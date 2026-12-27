@@ -1,0 +1,9 @@
+Logo PAYPA Kottabarat (logo-paypa.webp): berkas logo yang disediakan Fais Bayu Saputra pada 27 Desember 2026 untuk proyek tugas kuliah. Tampilan menggunakan berkas tersebut tanpa menggambar ulang atau mengubah bentuknya. Konfirmasi sumber dan izin publikasi kepada pengurus sebelum mengunggah ke produksi.
+
+Aset versi sebelumnya (logo.svg, tidak lagi dipakai dalam antarmuka): Logo Muhammadiyah, K. H. Siradj Dahlan; vektor oleh Hibensis; Wikimedia Commons.
+Sumber: https://commons.wikimedia.org/wiki/File:Muhammadiyah.svg
+Lisensi: https://creativecommons.org/licenses/by-sa/4.0/ (CC BY-SA 4.0).
+
+Font Manrope dan Plus Jakarta Sans: SIL Open Font License 1.1. Berkas font lokal diambil dari paket Fontsource Variable; lihat manrope-LICENSE.txt dan plus-jakarta-sans-LICENSE.txt.
+
+Ikon antarmuka: Phosphor Icons, versi 2.1.1 (MIT). Ikon duotone dan regular diadaptasi untuk sprite SVG lokal dengan ID yang kompatibel dengan komponen PAYPA; lihat phosphor-LICENSE.txt.
