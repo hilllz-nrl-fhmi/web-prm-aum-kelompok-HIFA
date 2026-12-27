@@ -28,7 +28,7 @@ function Spotlight({ photos }) {
 
   useEffect(() => {
     if (n < 2 || paused || hover || zoom) return;
-    const timer = setTimeout(() => setIndex(i => i + 1), 1000);
+    const timer = setTimeout(() => setIndex(i => i + 1), 2000);
     return () => clearTimeout(timer);
   }, [n, paused, hover, zoom, index]);
 
@@ -57,13 +57,25 @@ function Spotlight({ photos }) {
   return (
     <section className="paySpot" aria-label="Sorotan foto" aria-roledescription="karusel"
       onKeyDown={arrows}
-      onFocus={e => { if (!dialog.current?.open && e.target.matches(":focus-visible")) pause(true); }}
-      onPointerEnter={e => { if (e.pointerType === "mouse") setHover(true); }}
-      onPointerLeave={() => setHover(false)}>
-      <div className="psStage" onPointerDown={e => {
+      onFocus={e => { if (!dialog.current?.open && e.target.matches(":focus-visible")) pause(true); }}>
+      <div
+        className="psStage"
+        onPointerEnter={e => {
+          if (e.pointerType === "mouse") setHover(true);
+        }}
+        onPointerLeave={() => setHover(false)}
+        onPointerDown={e => {
           dragged.current = false;
-          start.current = { x: e.clientX, y: e.clientY };
-        }} onPointerUp={swipe} onPointerCancel={() => { start.current = null; }}>
+          start.current = {
+            x: e.clientX,
+            y: e.clientY
+          };
+        }}
+        onPointerUp={swipe}
+        onPointerCancel={() => {
+          start.current = null;
+        }}
+      >
         {(n === 1 ? [0] : [-2,-1,0,1,2]).map(offset => {
           const photo = photos[wrap(index + offset)];
           return (

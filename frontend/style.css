@@ -1165,3 +1165,199 @@ input::placeholder, textarea::placeholder { color: #718195; }
     transform: translateY(-2px) scale(1.06);
   }
 }
+/* Hover statistik */
+.stats > div {
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.stats > div:hover {
+  transform: translateY(-6px);
+  border-color: #93c5fd;
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.14);
+}
+
+.stats .tile {
+  transition: transform 0.3s ease;
+}
+
+.stats > div:hover .tile {
+  transform: scale(1.1);
+}
+/* Hover card konten */
+main .grid > article {
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease,
+              border-color 0.3s ease;
+}
+
+main .grid > article:hover {
+  transform: translateY(-6px);
+  border-color: #93c5fd;
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.14);
+}
+/* Kurangi animasi pada perangkat sentuh
+   dan pengguna yang membatasi gerakan */
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  .stats > div:hover,
+  main .grid > article:hover,
+  .stats > div:hover .tile {
+    transform: none;
+  }
+}
+
+/* Statistik dengan lima card */
+.stats:has(> div:nth-child(5)) {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.stats:has(> div:nth-child(5)) > div {
+  padding: 20px 16px;
+  gap: 12px;
+}
+
+/* Tablet dan HP */
+@media (max-width: 1100px) {
+  .stats:has(> div:nth-child(5)) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .stats:has(> div:nth-child(5)) > div:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Akreditasi PAYPA */
+.hero .payAcc-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.hero .payAcc-badges > .badge { margin: 0; }
+.hero .payAcc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  border: 1px solid #e3c97d;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #fff9e9, #fae9b5);
+  color: #73500d;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.45;
+  text-decoration: none;
+  transition: background-color .2s, box-shadow .2s, transform .2s;
+}
+.hero .payAcc-badge .icon { width: 14px; height: 14px; }
+@media (hover: hover) {
+  .hero .payAcc-badge:hover { box-shadow: 0 4px 15px #9c71172b; transform: translateY(-2px); }
+}
+.payAcc { scroll-margin-top: 105px; }
+@media (prefers-reduced-motion: reduce) {
+  .hero .payAcc-badge { transition: none; }
+  .hero .payAcc-badge:hover { transform: none; }
+}
+
+/* Sertifikat akreditasi PAYPA */
+.payAcc-certificateLink {
+  display: block;
+  width: fit-content;
+  max-width: min(100%, 300px);
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid #d9e6f2;
+  border-radius: 16px;
+  background: #f1f6fc;
+  box-shadow: 0 5px 16px #1233540c;
+  cursor: zoom-in;
+  transition: box-shadow .25s ease, border-color .25s ease;
+}
+.payAcc-certificateLink img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+@media (hover: hover) {
+  .payAcc-certificateLink:hover {
+    border-color: #93b9ef;
+    box-shadow: 0 10px 26px #12335420;
+  }
+}
+/* Layout akreditasi */
+.payAcc-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+}
+
+.payAcc-certificateLink {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.payAcc-certificateLink img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 380px;
+  object-fit: contain;
+}
+
+/* Detail akreditasi */
+.payAcc-detail h3 {
+  font-size: 30px;
+  color: #123354;
+  margin: 0 0 12px;
+}
+
+.payAcc-status {
+  display: inline-block;
+  background: #e7efff;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 30px;
+}
+
+.payAcc-detail dl {
+  margin: 22px 0 0;
+}
+
+.payAcc-detail dt {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.payAcc-detail dd {
+  margin: 5px 0 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+  color: #123354;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* Responsif */
+@media (max-width: 760px) {
+  .payAcc-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .payAcc-certificateLink img {
+    max-height: 300px;
+  }
+}

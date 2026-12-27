@@ -257,16 +257,94 @@ function Stat({ icon, label, value }) {
     </div>
   );
 }
+// Akreditasi: status dihitung berdasarkan tanggal WIB.
+function statusAkreditasi(p) {
+  const hariIni = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Jakarta" });
+  if (p.akreditasi_sampai && p.akreditasi_sampai < hariIni) return "Masa berlaku berakhir";
+  if (p.akreditasi_mulai && p.akreditasi_mulai > hariIni) return "Belum berlaku";
+  if (p.akreditasi_mulai && p.akreditasi_sampai) return "Berlaku";
+  return "Masa berlaku belum lengkap";
+}
+
+function Akreditasi({ p }) {
+  if (!p.akreditasi_predikat && !p.akreditasi_gambar)
+    return null;
+
+  return (
+    <section id="akreditasi" className="chapter payAcc">
+      <h2>Akreditasi</h2>
+
+      <div className="payAcc-layout">
+        {/* Gambar sertifikat */}
+        {p.akreditasi_gambar ? (
+          <a
+            className="payAcc-certificateLink"
+            href={p.akreditasi_gambar}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src={p.akreditasi_gambar}
+              alt="Sertifikat akreditasi PAYPA Kottabarat"
+              loading="lazy"
+            />
+          </a>
+        ) : (
+          <p className="empty">
+            Sertifikat belum tersedia.
+          </p>
+        )}
+
+        {/* Informasi akreditasi */}
+        <div className="payAcc-detail">
+          <h3>Predikat {p.akreditasi_predikat || "—"}</h3>
+
+          <span className="payAcc-status">
+            {statusAkreditasi(p)}
+          </span>
+
+          <dl>
+            <dt>Lembaga penerbit</dt>
+            <dd>{p.akreditasi_lembaga || missing}</dd>
+
+            <dt>Nomor sertifikat</dt>
+            <dd>{p.akreditasi_nomor || missing}</dd>
+
+            <dt>Masa berlaku</dt>
+            <dd>
+              {p.akreditasi_mulai
+                ? date(p.akreditasi_mulai)
+                : "—"}
+              {" – "}
+              {p.akreditasi_sampai
+                ? date(p.akreditasi_sampai)
+                : "—"}
+            </dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function Home({ p }) {
   return (
     <>
       <div className="hero">
         <div>
-          <small className="badge">
+          <div className="payAcc-badges">
+            <small className="badge">
             {p.jenis === "AUM sosial"
               ? "Amal Usaha Muhammadiyah · Bidang Sosial"
               : p.jenis || p.singkat}
           </small>
+            {p.akreditasi_predikat?.trim() && (
+              <Link className="payAcc-badge" to="/profil#akreditasi">
+                <span>Akreditasi {p.akreditasi_predikat}{statusAkreditasi(p) === "Masa berlaku berakhir" ? " · Berakhir" : statusAkreditasi(p) === "Belum berlaku" ? " · Belum berlaku" : ""}</span>
+                <Icon name="arrow-right" />
+              </Link>
+            )}
+          </div>
           <Title name={p.nama || "Portal AUM"} desc={p.tentang} />
           <p>{p.tagline || p.tentang?.split("\n")[0]}</p>
           <div className="actions">
@@ -302,6 +380,17 @@ function Home({ p }) {
             label={p["label" + i] || missing}
           />
         ))}
+        {p.akreditasi_predikat && (
+      <Stat
+        icon="newspaper"
+        label={
+          statusAkreditasi(p) === "Berlaku"
+            ? "Akreditasi"
+            : "Akreditasi (" + statusAkreditasi(p) + ")"
+        }
+        value={p.akreditasi_predikat}
+      />
+    )}
       </div>
       {["layanan", "berita", "agenda"].map((t, i) => (
         <section key={t}>
@@ -404,6 +493,7 @@ function Profile({ p }) {
           )}
         </section>
       ))}
+      <Akreditasi p={p} />
       <h2 id="pengurus">Susunan Pengurus</h2>
       <Load paths={["pengurus/"]}>
         {(items) => (
@@ -590,7 +680,7 @@ const sections = {
   sorotan: ["Foto sorotan", "nama gambar kredit urutan aktif"],
   profil: [
     "Profil & kontak",
-    "nama singkat jenis induk tagline tentang sejarah visi misi alamat jam telepon email jumlah_anak label1 nilai1 label2 nilai2 label3 nilai3 hero kredit",
+    "nama singkat jenis induk tagline tentang sejarah visi misi alamat jam telepon email jumlah_anak label1 nilai1 label2 nilai2 label3 nilai3 hero kredit akreditasi_predikat akreditasi_lembaga akreditasi_nomor akreditasi_mulai akreditasi_sampai akreditasi_gambar",
   ],
   agenda: ["Agenda", "nama mulai tempat keterangan"],
   rutin: ["Kegiatan rutin", "nama kategori frekuensi urutan aktif"],
@@ -601,6 +691,12 @@ const sections = {
   pesan: ["Pesan masuk", ""],
 };
 const captions = {
+  akreditasi_gambar: "Foto sertifikat akreditasi (maks. 4 MB)",
+  akreditasi_predikat: "Predikat akreditasi",
+  akreditasi_lembaga: "Lembaga penerbit akreditasi",
+  akreditasi_nomor: "Nomor sertifikat akreditasi",
+  akreditasi_mulai: "Tanggal mulai akreditasi",
+  akreditasi_sampai: "Masa berlaku akreditasi sampai",
   kategori: "Kategori",
   frekuensi: "Frekuensi (boleh kosong)",
   aktif: "Tampilan di website",
@@ -647,7 +743,7 @@ function Editor({ section, item, done, cancel }) {
   async function submit(e) {
     e.preventDefault();
     const data = new FormData(e.currentTarget);
-    for (const key of ["hero", "gambar", "foto"]) {
+    for (const key of ["hero", "gambar", "foto", "akreditasi_gambar"]) {
       if (!data.get(key)?.size) data.delete(key);
       if (data.has("clear_" + key)) {
         data.set(key, "");
@@ -688,6 +784,8 @@ function Editor({ section, item, done, cancel }) {
           {
             mulai: "datetime-local",
             tanggal: "date",
+            akreditasi_mulai: "date",
+            akreditasi_sampai: "date",
             email: "email",
             url: "url",
             urutan: "number",
@@ -707,7 +805,7 @@ function Editor({ section, item, done, cancel }) {
           "ringkasan",
           "isi",
         ].includes(k);
-        const photo = ["foto", "gambar", "hero"].includes(k);
+        const photo = ["foto", "gambar", "hero", "akreditasi_gambar"].includes(k);
         return (
           <div
             key={k}

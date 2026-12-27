@@ -1,5 +1,8 @@
 /* Sorotan beranda */
-.paySpot { margin: 32px 0 0; }
+.paySpot {
+  margin: 32px 0 0;
+}
+
 .paySpot .psStage {
   position: relative;
   isolation: isolate;
@@ -9,6 +12,8 @@
   border-radius: 22px;
   user-select: none;
 }
+
+/* Card foto */
 .paySpot .psCard {
   position: absolute;
   top: 5%;
@@ -23,11 +28,18 @@
   border-radius: 22px;
   cursor: zoom-in;
   transform: translateX(calc(var(--slot) * 96%)) scale(.89);
-  transition: transform .48s cubic-bezier(.22,.75,.25,1), opacity .4s, filter .35s;
-  opacity: .76;
+  transition:
+    transform .7s cubic-bezier(.22, .75, .25, 1),
+    opacity .5s,
+    filter .5s;
   filter: saturate(.75);
 }
-.paySpot .psCard[data-side="2"] { opacity: 0; pointer-events: none; }
+
+.paySpot .psCard[data-side="2"] {
+  opacity: 0;
+  pointer-events: none;
+}
+
 .paySpot .psCard[data-side="0"] {
   transform: scale(1);
   z-index: 2;
@@ -35,6 +47,7 @@
   opacity: 1;
   filter: none;
 }
+
 .paySpot .psCard img {
   width: 100%;
   height: 100%;
@@ -42,6 +55,7 @@
   display: block;
   transition: transform .36s ease;
 }
+
 .paySpot .psCard span {
   position: absolute;
   inset: auto 0 0;
@@ -56,39 +70,155 @@
   opacity: 0;
   transition: opacity .3s;
 }
-.paySpot .psCard[data-side="0"] span { opacity: 1; }
-@media (hover: hover) {
-  .paySpot .psCard:hover { z-index: 3; filter: none; opacity: 1; }
-  .paySpot .psCard:hover img { transform: scale(1.1); }
-  .paySpot .psCard:hover span { opacity: 1; }
+
+.paySpot .psCard[data-side="0"] span {
+  opacity: 1;
 }
+
+/* Navigasi galeri */
 .paySpot .psBar {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 10px;
-  font: 700 14px var(--font);
-  font-variant-numeric: tabular-nums;
+  gap: 12px;
+  margin-top: 16px;
   color: var(--primary);
-  margin-top: 8px;
+  font: 600 14px var(--font);
+  font-variant-numeric: tabular-nums;
 }
+
 .paySpot .psBar button {
-  border: 1px solid var(--line);
-  width: 40px;
-  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  min-height: 42px;
   padding: 0;
+  gap: 0;
+  border: 1px solid #d7e3f0;
   border-radius: 50%;
   background: white;
   color: var(--primary);
-  font-size: 23px;
-  justify-content: center;
+  font-size: 20px;
+  line-height: 1;
+  box-shadow: 0 3px 8px #2563eb0d;
+  transition:
+    background .25s ease,
+    color .25s ease,
+    transform .25s ease,
+    box-shadow .25s ease;
 }
-.paySpot .psBar button[title] { font-size: 14px; }
-.paySpot .psBar button:hover { color: white; background: var(--pine); }
-.paySpot small { display: block; color: var(--muted); font-weight: 400; }
-.paySpot .psBar small { width: 100%; text-align: center; }
-.paySpot .psBar:empty { display: none; }
+
+.paySpot .psBar > span {
+  min-width: 38px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Ikon navigasi */
+.paySpot .psBar button[aria-label="Foto sebelumnya"],
+.paySpot .psBar button[aria-label="Foto berikutnya"] {
+  font-size: 0;
+}
+
+.paySpot .psBar button[aria-label="Foto sebelumnya"]::before,
+.paySpot .psBar button[aria-label="Foto berikutnya"]::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+}
+
+.paySpot .psBar button[aria-label="Foto sebelumnya"]::before {
+  transform: rotate(135deg);
+}
+
+.paySpot .psBar button[aria-label="Foto berikutnya"]::before {
+  transform: rotate(-45deg);
+}
+
+/* Tombol play dan pause */
+.paySpot .psBar button[title="Putar otomatis"],
+.paySpot .psBar button[title="Jeda otomatis"] {
+  background: var(--primary);
+  color: white;
+  border-color: transparent;
+  font-size: 0;
+  line-height: 0;
+}
+
+.paySpot .psBar button[title]::before {
+  content: "";
+  display: block;
+  width: 13px;
+  height: 14px;
+}
+
+.paySpot .psBar button[title="Putar otomatis"]::before {
+  background: currentColor;
+  clip-path: polygon(15% 0, 100% 50%, 15% 100%);
+}
+
+.paySpot .psBar button[title="Jeda otomatis"]::before {
+  background: linear-gradient(
+    to right,
+    currentColor 0 35%,
+    transparent 35% 65%,
+    currentColor 65% 100%
+  );
+}
+
+.paySpot .psBar button:active {
+  transform: scale(.94);
+}
+
+/* Hover galeri */
+@media (hover: hover) {
+  .paySpot .psCard:hover {
+    z-index: 3;
+    filter: none;
+    opacity: 1;
+  }
+
+  .paySpot .psCard:hover img {
+    transform: scale(1.1);
+  }
+
+  .paySpot .psCard:hover span {
+    opacity: 1;
+  }
+
+  .paySpot .psBar button:hover {
+    background: var(--pine);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px #2563eb2e;
+  }
+}
+
+/* Kredit foto */
+.paySpot small {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.paySpot .psBar small {
+  flex-basis: 100%;
+  text-align: center;
+}
+
+.paySpot .psBar:empty {
+  display: none;
+}
+
+/* Preview foto */
 .paySpot dialog {
   width: min(94vw, 980px);
   border: none;
@@ -97,30 +227,60 @@
   text-align: center;
   background: var(--bg);
 }
-.paySpot dialog::backdrop { background: #0b2541d9; backdrop-filter: blur(6px); }
-.paySpot dialog > div { padding: 14px; }
-.paySpot dialog img { display: block; width: 100%; max-height: 65dvh; object-fit: contain; border-radius: 12px; }
-.paySpot dialog p { margin: 10px 0 4px; font-weight: 700; }
-@media (max-width: 760px) {
-  .paySpot { margin-top: 18px; }
-  .paySpot .psStage { aspect-ratio: 1.85; }
-  .paySpot .psCard { width: 76%; left: 12%; border-radius: 13px; }
+
+.paySpot dialog::backdrop {
+  background: #0b2541d9;
+  backdrop-filter: blur(6px);
 }
-@media (prefers-reduced-motion: reduce) {
-  .paySpot .psCard, .paySpot .psCard img, .paySpot .psCard span { transition: none; }
+
+.paySpot dialog > div {
+  padding: 14px;
 }
-/* Kontrol putar/jeda tetap memakai label aksesibel dari komponen. */
-.paySpot .psBar button[title] { font-size: 0; }
-.paySpot .psBar button[title]::before {
-  content: "";
+
+.paySpot dialog img {
   display: block;
-  width: 15px;
-  height: 15px;
-  background: currentColor;
+  width: 100%;
+  max-height: 65dvh;
+  object-fit: contain;
+  border-radius: 12px;
 }
-.paySpot .psBar button[title="Putar otomatis"]::before {
-  clip-path: polygon(18% 0, 100% 50%, 18% 100%);
+
+.paySpot dialog p {
+  margin: 10px 0 4px;
+  font-weight: 700;
 }
-.paySpot .psBar button[title="Jeda otomatis"]::before {
-  clip-path: polygon(10% 0, 40% 0, 40% 100%, 10% 100%, 10% 0, 60% 0, 90% 0, 90% 100%, 60% 100%, 60% 0);
+
+/* Responsif */
+@media (max-width: 760px) {
+  .paySpot {
+    margin-top: 18px;
+  }
+
+  .paySpot .psStage {
+    aspect-ratio: 1.85;
+  }
+
+  .paySpot .psCard {
+    width: 76%;
+    left: 12%;
+    border-radius: 13px;
+  }
+
+  .paySpot .psBar {
+    gap: 8px;
+    margin-top: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .paySpot .psCard,
+  .paySpot .psCard img,
+  .paySpot .psCard span,
+  .paySpot .psBar button {
+    transition: none;
+  }
+
+  .paySpot .psBar button:hover {
+    transform: none;
+  }
 }
