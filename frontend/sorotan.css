@@ -1,0 +1,126 @@
+/* Sorotan beranda */
+.paySpot { margin: 32px 0 0; }
+.paySpot .psStage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  aspect-ratio: 3.65;
+  touch-action: pan-y pinch-zoom;
+  border-radius: 22px;
+  user-select: none;
+}
+.paySpot .psCard {
+  position: absolute;
+  top: 5%;
+  left: 29%;
+  width: 42%;
+  height: 90%;
+  display: block;
+  border: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--sage);
+  border-radius: 22px;
+  cursor: zoom-in;
+  transform: translateX(calc(var(--slot) * 96%)) scale(.89);
+  transition: transform .48s cubic-bezier(.22,.75,.25,1), opacity .4s, filter .35s;
+  opacity: .76;
+  filter: saturate(.75);
+}
+.paySpot .psCard[data-side="2"] { opacity: 0; pointer-events: none; }
+.paySpot .psCard[data-side="0"] {
+  transform: scale(1);
+  z-index: 2;
+  box-shadow: 0 8px 24px #12335430;
+  opacity: 1;
+  filter: none;
+}
+.paySpot .psCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .36s ease;
+}
+.paySpot .psCard span {
+  position: absolute;
+  inset: auto 0 0;
+  background: linear-gradient(transparent, #123354de);
+  padding: 44px 6% 5%;
+  color: white;
+  text-align: left;
+  font-size: clamp(14px, 1.45vw, 20px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: 0;
+  transition: opacity .3s;
+}
+.paySpot .psCard[data-side="0"] span { opacity: 1; }
+@media (hover: hover) {
+  .paySpot .psCard:hover { z-index: 3; filter: none; opacity: 1; }
+  .paySpot .psCard:hover img { transform: scale(1.1); }
+  .paySpot .psCard:hover span { opacity: 1; }
+}
+.paySpot .psBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font: 700 14px var(--font);
+  font-variant-numeric: tabular-nums;
+  color: var(--primary);
+  margin-top: 8px;
+}
+.paySpot .psBar button {
+  border: 1px solid var(--line);
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  background: white;
+  color: var(--primary);
+  font-size: 23px;
+  justify-content: center;
+}
+.paySpot .psBar button[title] { font-size: 14px; }
+.paySpot .psBar button:hover { color: white; background: var(--pine); }
+.paySpot small { display: block; color: var(--muted); font-weight: 400; }
+.paySpot .psBar small { width: 100%; text-align: center; }
+.paySpot .psBar:empty { display: none; }
+.paySpot dialog {
+  width: min(94vw, 980px);
+  border: none;
+  border-radius: 22px;
+  padding: 0;
+  text-align: center;
+  background: var(--bg);
+}
+.paySpot dialog::backdrop { background: #0b2541d9; backdrop-filter: blur(6px); }
+.paySpot dialog > div { padding: 14px; }
+.paySpot dialog img { display: block; width: 100%; max-height: 65dvh; object-fit: contain; border-radius: 12px; }
+.paySpot dialog p { margin: 10px 0 4px; font-weight: 700; }
+@media (max-width: 760px) {
+  .paySpot { margin-top: 18px; }
+  .paySpot .psStage { aspect-ratio: 1.85; }
+  .paySpot .psCard { width: 76%; left: 12%; border-radius: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .paySpot .psCard, .paySpot .psCard img, .paySpot .psCard span { transition: none; }
+}
+/* Kontrol putar/jeda tetap memakai label aksesibel dari komponen. */
+.paySpot .psBar button[title] { font-size: 0; }
+.paySpot .psBar button[title]::before {
+  content: "";
+  display: block;
+  width: 15px;
+  height: 15px;
+  background: currentColor;
+}
+.paySpot .psBar button[title="Putar otomatis"]::before {
+  clip-path: polygon(18% 0, 100% 50%, 18% 100%);
+}
+.paySpot .psBar button[title="Jeda otomatis"]::before {
+  clip-path: polygon(10% 0, 40% 0, 40% 100%, 10% 100%, 10% 0, 60% 0, 90% 0, 90% 100%, 60% 100%, 60% 0);
+}
