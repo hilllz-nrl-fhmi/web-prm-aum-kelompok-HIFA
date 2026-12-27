@@ -1,0 +1,58 @@
+/* Animasi saat konten masuk ke layar */
+@keyframes payRevealIn {
+  from { opacity: 0; translate: 0 18px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes payMenu {
+  from { opacity: 0; translate: -7px 0; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes payPudar {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .payRevealPending {
+    opacity: 0;
+  }
+  .payRevealVisible {
+    animation: payRevealIn 480ms cubic-bezier(.22,.72,.25,1)
+      var(--pay-reveal-delay, 0ms) backwards;
+  }
+  .paySpot.payRevealVisible {
+    animation-name: payPudar;
+  }
+  .payRevealPending:focus-within,
+  .payRevealVisible:focus-within {
+    opacity: 1;
+    animation: none;
+  }
+
+  /* Transisi dashboard */
+  .adminUI .canvas > :not([role="status"]),
+  .adminUI .canvas .box {
+    animation: payRevealIn 340ms ease-out backwards;
+  }
+
+  /* Navigasi publik dan ruang pengurus */
+  header nav.expanded { animation: payPudar 175ms ease-out backwards; }
+  header nav.expanded > a,
+  .adminUI .side.shown > div:not(.identity) > button {
+    animation: payMenu 245ms ease-out backwards;
+    animation-delay: calc(var(--payLangkah, 0) * 45ms + var(--payMulai, 30ms));
+  }
+  .adminUI .side.shown > div:nth-child(3) { --payMulai: 340ms; }
+  :is(header nav.expanded > a, .adminUI .side.shown > div > button):nth-of-type(2) { --payLangkah: 1; }
+  :is(header nav.expanded > a, .adminUI .side.shown > div > button):nth-of-type(3) { --payLangkah: 2; }
+  :is(header nav.expanded > a, .adminUI .side.shown > div > button):nth-of-type(4) { --payLangkah: 3; }
+  :is(header nav.expanded > a, .adminUI .side.shown > div > button):nth-of-type(5) { --payLangkah: 4; }
+  :is(header nav.expanded > a, .adminUI .side.shown > div > button):nth-of-type(6) { --payLangkah: 5; }
+  :is(header nav.expanded > a, .adminUI .side.shown > div > button):nth-of-type(7) { --payLangkah: 6; }
+  header nav > a, .adminUI .side button {
+    transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease;
+  }
+  :is(header nav.expanded > a, .adminUI .side.shown button):focus-visible {
+    animation: none;
+  }
+}
