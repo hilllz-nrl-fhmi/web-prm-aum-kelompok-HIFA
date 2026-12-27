@@ -1,0 +1,21 @@
+name: Portal AUM
+on: [push, pull_request]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: astral-sh/setup-uv@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: uv sync --frozen && uv run python manage.py test
+        working-directory: backend
+      - run: npm ci && npm run build
+        working-directory: frontend
+        env:
+          VITE_API_URL: http://localhost:8000/api/
+      - run: docker compose config --quiet
