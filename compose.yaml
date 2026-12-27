@@ -1,0 +1,43 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: portal
+      POSTGRES_HOST_AUTH_METHOD: trust
+    volumes:
+      - database:/var/lib/postgresql/data
+    networks: [internal]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d portal"]
+      interval: 4s
+      timeout: 4s
+      retries: 15
+  api:
+    build: ./backend
+    env_file:
+      - path: ./backend/.env
+        required: false
+    environment:
+      DATABASE_URL: postgresql://postgres@db:5432/portal
+      PORT: 8000
+      DEBUG: "True"
+    networks: [internal, default]
+    depends_on:
+      db:
+        condition: service_healthy
+    ports: ["127.0.0.1:8000:8000"]
+    volumes:
+      - media:/app/media
+  web:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://localhost:8000/api/
+    depends_on: [api]
+    ports: ["127.0.0.1:3000:80"]
+networks:
+  internal:
+    internal: true
+volumes:
+  database:
+  media:
