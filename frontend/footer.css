@@ -1,0 +1,234 @@
+footer.payFooter {
+  --paper: #123354;
+  --rule: #c4def82e;
+  background: radial-gradient(ellipse at 95% 0%, #245c9c 0%, transparent 68%),
+    linear-gradient(130deg, #102d48, #163e65 72%, #184c78);
+  padding: 0 var(--pad);
+  border-top: 1px solid var(--rule);
+  color: #d9e9f8;
+  font-size: 14px;
+  line-height: 1.55;
+}
+/* Jarak kartu kontak di beranda */
+main.home, main.home + aside {
+  --contact-gap: clamp(32px, 4vw, 56px);
+}
+main.home {
+  padding-bottom: var(--contact-gap);
+}
+main.home > section:last-child > :last-child {
+  margin-bottom: 0;
+}
+main.home + aside {
+  margin-bottom: var(--contact-gap);
+}
+.pfGrid {
+  display: grid;
+  grid-template-columns: 2.1fr 0.88fr 0.95fr 1.22fr;
+  gap: clamp(24px, 4vw, 66px);
+  padding: 55px 0 42px;
+}
+.pfGrid > * {
+  min-width: 0;
+}
+.payFooter a {
+  color: inherit;
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  font: inherit;
+  width: fit-content;
+}
+.payFooter a:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.payFooter .pfIdentity {
+  gap: 13px;
+  text-decoration: none;
+  color: #fff;
+  font: 800 21px/1.18 var(--heading);
+  letter-spacing: -0.025em;
+}
+.pfIdentity img {
+  width: 54px;
+  height: 54px;
+  flex: none;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid #fff;
+}
+.pfIdentity small {
+  display: block;
+  margin-top: 4px;
+  font: 400 13px/1.55 var(--font);
+  letter-spacing: 0;
+  color: #d2e5f5;
+  max-width: 39ch;
+}
+.pfAddress {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 19px;
+  font-size: 14px;
+}
+.pfAddress a,
+.pfHours {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.pfAddress .icon {
+  width: 16px;
+  height: 16px;
+  color: #9bcdfc;
+  margin-top: 3px;
+}
+.pfSocial {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 18px;
+}
+.pfSocial a {
+  background: #ffffff13;
+  color: #eaf4ff;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  justify-content: center;
+}
+.pfSocial a:hover {
+  background: #2563eb;
+  color: white;
+}
+.pfSocial svg {
+  width: 18px;
+  height: 18px;
+}
+.pfCol {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  padding-top: 6px;
+}
+.pfCol h3 {
+  color: #fff;
+  font: 750 16px/1.35 var(--heading);
+  letter-spacing: -0.01em;
+  margin: 0 0 6px;
+}
+.pfCol h3:after {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 3px;
+  background: var(--gold);
+  border-radius: 6px;
+  margin-top: 10px;
+}
+.pfRelated .icon {
+  width: 15px;
+  height: 15px;
+  color: #9bcdfc;
+}
+.pfLogin {
+  color: #eaf4ff;
+  font: 600 14px var(--font);
+  margin-top: 6px;
+  border: 1px solid #a1c7ef6b;
+  padding: 9px 13px;
+  border-radius: 12px;
+}
+.payFooter .pfLogin:hover {
+  background: #ffffff16;
+  color: white;
+  text-decoration: none;
+}
+.pfBase {
+  border-top: 1px solid var(--rule);
+  color: #c6dcef;
+  font-size: 12px;
+  line-height: 1.55;
+  text-align: left;
+  padding: 20px 0 25px;
+}
+.pfBase strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+}
+.pfBase p {
+  margin: 6px 0 0;
+}
+.pfBase a {
+  display: inline;
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.profil .chapter,
+.profil #pengurus {
+  scroll-margin-top: 110px;
+}
+@media (max-width: 970px) {
+  .pfGrid {
+    grid-template-columns: 1fr 1fr 1.2fr;
+    gap: 28px;
+  }
+  .pfBrand {
+    grid-column: 1/-1;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    align-items: start;
+    gap: 16px 30px;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 24px;
+  }
+  .pfAddress {
+    margin: 0;
+    grid-row: span 2;
+  }
+  .pfSocial {
+    margin: 0;
+  }
+}
+@media (max-width: 650px) {
+  .pfGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 16px;
+    padding: 34px 0 26px;
+  }
+  .pfBrand {
+    display: block;
+  }
+  .pfIdentity img {
+    width: 46px;
+    height: 46px;
+  }
+  .pfAddress,
+  .pfSocial {
+    margin-top: 16px;
+  }
+  .pfCol {
+    font-size: 14px;
+    gap: 9px;
+  }
+  .pfRelated {
+    grid-column: 1/-1;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    align-items: center;
+  }
+  .pfRelated h3 {
+    width: 100%;
+  }
+  .pfLogin { max-width: 100%; }
+}

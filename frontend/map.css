@@ -1,0 +1,82 @@
+.kontak .payMap {
+  margin: 24px 0 0;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+.kontak .payMap h3 {
+  margin: 0 0 12px;
+}
+.payMap p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 14px;
+}
+.payMap iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 320px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--sage);
+  box-sizing: border-box;
+}
+.payMap .mapActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+.payMap .mapActions a {
+  font-size: 14px;
+  gap: 6px;
+}
+.payMap .button {
+  padding: 10px 15px;
+}
+.payMap .icon {
+  width: 17px;
+  height: 17px;
+}
+@media (max-width: 520px) {
+  .kontak .split > div {
+    padding: 20px;
+  }
+  .payMap .mapActions a {
+    width: 100%;
+    justify-content: center;
+  }
+}
+/* Tablet */
+@media (max-width: 900px) {
+  .payMap iframe {
+    width: 100%;
+    height: 300px;
+  }
+}
+
+/* Smartphone */
+@media (max-width: 600px) {
+  .kontak .payMap {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .payMap iframe {
+    width: 100%;
+    height: 260px;
+    border-radius: 12px;
+  }
+
+  .payMap .mapActions {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .payMap .mapActions a {
+    width: 100%;
+    justify-content: center;
+  }
+}
