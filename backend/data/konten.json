@@ -8,7 +8,7 @@
       "induk": "Pimpinan Cabang ‘Aisyiyah Kottabarat, Surakarta",
       "tagline": "",
       "tentang": "Sejak Oktober 1958, PAYPA Kottabarat mendampingi anak perempuan di Surakarta melalui pendidikan sekolah, pembinaan agama, dan pelatihan keterampilan. Panti ini merupakan amal usaha sosial ‘Aisyiyah yang berlandaskan semangat Surah Al-Ma’un.\r\n\r\nMenurut Profil Singkat PAYPA 2026, Kementerian Sosial RI memberikan akreditasi B untuk periode 5 Desember 2025 hingga 5 Desember 2028.",
-      "sejarah": "Oktober 1958 — PAYPA memulai kegiatannya di Surakarta. Pada tahun-tahun awal, panti beberapa kali berpindah tempat.\r\n20 Juli 1964 — Panti mulai menempati rumah wakaf di Jalan Sam Ratulangi No. 34.\r\n1968 — Pimpinan Daerah ‘Aisyiyah Surakarta menyerahkan pengelolaan PAYPA kepada Pimpinan Cabang ‘Aisyiyah Kottabarat.\r\n1972–1978 — Pengurus membeli tanah dan menerima wakaf untuk perluasan asrama di Jalan Sam Ratulangi No. 38. Pembangunan dimulai pada 1974 dan gedung dibuka pada 12 November 1978.\r\n1 Juli 2025 — Pembangunan kembali gedung utama dimulai. Bangunan lama diganti dengan gedung dua lantai.\r\n28 Maret 2026 — Ketua Umum PP ‘Aisyiyah, Salmah Orbayinah, meresmikan gedung baru PAYPA Kottabarat.",
+      "sejarah": "Oktober 1958 - PAYPA memulai kegiatannya di Surakarta. Pada tahun-tahun awal, panti beberapa kali berpindah tempat.\r\n20 Juli 1964 - Panti mulai menempati rumah wakaf di Jalan Sam Ratulangi No. 34.\r\n1968 - Pimpinan Daerah ‘Aisyiyah Surakarta menyerahkan pengelolaan PAYPA kepada Pimpinan Cabang ‘Aisyiyah Kottabarat.\r\n1972-1978 - Pengurus membeli tanah dan menerima wakaf untuk perluasan asrama di Jalan Sam Ratulangi No. 38. Pembangunan dimulai pada 1974 dan gedung dibuka pada 12 November 1978.\r\n1 Juli 2025 - Pembangunan kembali gedung utama dimulai. Bangunan lama diganti dengan gedung dua lantai.\r\n28 Maret 2026 - Ketua Umum PP ‘Aisyiyah, Salmah Orbayinah, meresmikan gedung baru PAYPA Kottabarat.",
       "visi": "Berusaha lebih meningkatkan pendidikan, kesehatan, dan kedisiplinan bagi anak-anak asuh di dalam maupun di luar panti.\r\nMenanamkan rasa disiplin dan tanggung jawab pada anak asuh dalam pendidikan sekolah, agama, kebersihan, dan ketertiban lingkungan di panti asuhan. Pembinaan dipimpin oleh ketua regu masing-masing dan diawasi oleh Bapak/Ibu pengasuh.",
       "misi": "Meningkatkan pendidikan keagamaan melalui pengajian, pendidikan akhlak, budi pekerti, dan Kemuhammadiyahan. Memperdalam bacaan Al-Qur’an, mengadakan diskusi dan penataran agama, serta mendatangkan guru tahsin, hadis, dan qiraah.\r\nMeningkatkan kemampuan dalam bidang studi, kesenian, dan olahraga melalui les tambahan, antara lain bahasa Inggris, matematika, dan komputer. Mendatangkan pelatih rebana atau hadroh dan Tapak Suci.\r\nMeningkatkan keterampilan agar anak mandiri melalui latihan menjahit, menyulam, memasak, membuat kue dan makanan ringan, memotong rambut, merawat diri, membuat telur asin dan botok telur asin, serta merangkai buket dan hiasan hantaran.",
       "alamat": "Jl. Samratulangi No.38, Manahan, Kec. Banjarsari, Kota Surakarta, Jawa Tengah 57139.",
@@ -23,7 +23,13 @@
       "label2": "Lahan perluasan asrama",
       "nilai2": "800 m²",
       "label3": "Gedung utama baru",
-      "nilai3": "2 lantai"
+      "nilai3": "2 lantai",
+      "akreditasi_predikat": "B",
+      "akreditasi_lembaga": "Kementerian Sosial RI",
+      "akreditasi_nomor": "1233.SA-LKS.B/2025",
+      "akreditasi_mulai": "2025-12-05",
+      "akreditasi_sampai": "2028-12-05",
+      "akreditasi_gambar": "Profil-1-akreditasi.jpeg"
     }
   ],
   "Pengurus": [
@@ -138,60 +144,60 @@
       "nama": "Bimbingan belajar",
       "urutan": 1,
       "slug": "bimbingan-belajar",
-      "ringkasan": "Pendampingan pelajaran sekolah, dari matematika hingga bahasa Inggris.",
-      "gambar": "Layanan-1.jpg",
+      "ringkasan": "Mendukung perkembangan akademik anak asuh melalui pendampingan dan bimbingan belajar.",
+      "gambar": "Layanan-1.png",
       "kredit": "",
-      "deskripsi": "PAYPA mendukung pendidikan formal dengan mendatangkan guru les dan memfasilitasi pelajaran tambahan di sekolah. Materi untuk jenjang menengah mencakup matematika, bahasa Inggris, dan komputer."
+      "deskripsi": "Program bimbingan belajar bertujuan membantu anak asuh memahami materi pelajaran, mengatasi kesulitan belajar, serta meningkatkan kemampuan akademik, motivasi, dan kemandirian dalam belajar."
     },
     {
       "id": 2,
       "nama": "Al-Qur’an dan akhlak",
       "urutan": 2,
       "slug": "al-quran-dan-akhlak",
-      "ringkasan": "Belajar memperbaiki bacaan Al-Qur’an dan membahas penerapan akhlak sehari-hari.",
-      "gambar": "",
+      "ringkasan": "Meningkatkan pemahaman Al-Qur’an serta membentuk karakter dan akhlak mulia anak asuh.",
+      "gambar": "Layanan-2.png",
       "kredit": "",
-      "deskripsi": "Tahsin, qiraah, dan hafalan menjadi bagian dari pembelajaran Al-Qur’an di PAYPA. Kajian hadis, tafsir, budi pekerti, dan Kemuhammadiyahan melengkapi kegiatan ini."
+      "deskripsi": "Program Al-Qur’an dan akhlak bertujuan meningkatkan kemampuan membaca dan memahami Al-Qur’an, memperkuat nilai keislaman, serta membiasakan penerapan akhlak mulia dalam kehidupan sehari-hari."
     },
     {
       "id": 3,
       "nama": "Keterampilan dan wirausaha",
       "urutan": 3,
       "slug": "keterampilan-dan-wirausaha",
-      "ringkasan": "Praktik mengolah telur asin, membuat kue kering, dan merangkai hantaran.",
-      "gambar": "",
+      "ringkasan": "Mengembangkan keterampilan praktis, kreativitas, dan jiwa kewirausahaan anak asuh.",
+      "gambar": "Layanan-3.png",
       "kredit": "",
-      "deskripsi": "Di kelas memasak, peserta belajar membuat telur asin, botok telur asin, puding, dan aneka kue. Di kelas kerajinan, peserta menjahit, menyulam, serta menata buket dan hantaran. Kegiatan ini memberi bekal untuk merintis usaha mandiri."
+      "deskripsi": "Program keterampilan dan wirausaha membekali anak asuh dengan berbagai keterampilan melalui kegiatan praktik dan pelatihan. Program ini bertujuan membangun kemandirian, kreativitas, kepercayaan diri, serta jiwa kewirausahaan sebagai bekal masa depan."
     },
     {
       "id": 4,
       "nama": "Seni dan kreativitas digital",
       "urutan": 4,
       "slug": "seni-dan-kreativitas-digital",
-      "ringkasan": "Ruang berkarya lewat hadroh, batik, fotografi, dan penulisan cerpen.",
-      "gambar": "",
+      "ringkasan": "Mengembangkan bakat, minat, dan kreativitas anak asuh melalui berbagai kegiatan seni dan digital.",
+      "gambar": "Layanan-4.png",
       "kredit": "",
-      "deskripsi": "Kegiatan seni mencakup latihan rebana dan hadroh, membatik, serta membuat motif dengan teknik ecoprint. Pelatihan menulis cerpen, fotografi untuk media sosial, dan desain di Canva memberi kesempatan untuk menyampaikan gagasan melalui tulisan dan gambar."
+      "deskripsi": "Program seni dan kreativitas digital menjadi wadah bagi anak asuh untuk mengeksplorasi potensi, mengekspresikan diri, dan menghasilkan karya melalui berbagai kegiatan seni, budaya, serta pemanfaatan teknologi digital."
     },
     {
       "id": 5,
       "nama": "Olahraga dan kesehatan",
       "urutan": 5,
       "slug": "olahraga-dan-kesehatan",
-      "ringkasan": "Latihan Tapak Suci, renang, tenis meja, dan kegiatan luar ruang.",
-      "gambar": "",
+      "ringkasan": "Meningkatkan kebugaran, kesehatan, dan kedisiplinan anak asuh melalui berbagai aktivitas olahraga.",
+      "gambar": "Layanan-5.png",
       "kredit": "",
-      "deskripsi": "PAYPA memadukan latihan bela diri dengan kegiatan rekreasi seperti bersepeda, senam, dan jalan sehat. Peserta juga dapat berlatih renang dan tenis meja."
+      "deskripsi": "Program olahraga dan kesehatan bertujuan membangun pola hidup sehat, menjaga kebugaran fisik, serta menumbuhkan semangat sportivitas, kedisiplinan, dan kerja sama melalui berbagai kegiatan olahraga dan aktivitas luar ruang."
     },
     {
       "id": 6,
       "nama": "Kunjungan edukatif",
       "urutan": 6,
       "slug": "kunjungan-edukatif",
-      "ringkasan": "Mengenal layanan publik dan sejarah Surakarta melalui kunjungan langsung.",
-      "gambar": "",
+      "ringkasan": "Menambah wawasan dan pengalaman melalui kunjungan langsung ke berbagai tempat edukatif.",
+      "gambar": "Layanan-6.png",
       "kredit": "",
-      "deskripsi": "Di kantor pemadam kebakaran Surakarta, peserta mengenal tugas petugas dan cara menanggulangi kebakaran. Kunjungan ke Pura Mangkunegaran memperkenalkan sejarah setempat dan budaya Jawa."
+      "deskripsi": "Program kunjungan edukatif memberikan kesempatan kepada anak asuh untuk memperoleh pengetahuan dan pengalaman belajar di luar lingkungan panti. Melalui kegiatan ini, anak-anak dapat mengenal berbagai profesi, layanan publik, sejarah, dan budaya, sekaligus mengembangkan rasa ingin tahu serta keterampilan sosial."
     }
   ],
   "Berita": [
@@ -466,16 +472,40 @@
   "FotoSorotan": [
     {
       "id": 1,
-      "gambar": "FotoSorotan-1.jpg",
-      "nama": "Rebana",
+      "gambar": "FotoSorotan-1.png",
+      "nama": "Tim Rebana",
+      "kredit": "",
+      "urutan": 0,
+      "aktif": true
+    },
+    {
+      "id": 3,
+      "gambar": "FotoSorotan-3.jpeg",
+      "nama": "Gedung Utama",
+      "kredit": "",
+      "urutan": 0,
+      "aktif": true
+    },
+    {
+      "id": 4,
+      "gambar": "FotoSorotan-4.jpeg",
+      "nama": "Tampak Jalan",
+      "kredit": "",
+      "urutan": 0,
+      "aktif": true
+    },
+    {
+      "id": 5,
+      "gambar": "FotoSorotan-5.jpeg",
+      "nama": "Halaman",
       "kredit": "",
       "urutan": 0,
       "aktif": true
     },
     {
       "id": 2,
-      "gambar": "FotoSorotan-2.jpg",
-      "nama": "ECHOPRINT",
+      "gambar": "FotoSorotan-2.png",
+      "nama": "Ecoprint",
       "kredit": "",
       "urutan": 2,
       "aktif": true
