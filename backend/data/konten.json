@@ -1,0 +1,484 @@
+{
+  "Profil": [
+    {
+      "id": 1,
+      "nama": "Panti Asuhan Yatim Putri ‘Aisyiyah Cabang Kottabarat Surakarta",
+      "singkat": "PAYPA Kottabarat",
+      "jenis": "AUM sosial",
+      "induk": "Pimpinan Cabang ‘Aisyiyah Kottabarat, Surakarta",
+      "tagline": "",
+      "tentang": "Sejak Oktober 1958, PAYPA Kottabarat mendampingi anak perempuan di Surakarta melalui pendidikan sekolah, pembinaan agama, dan pelatihan keterampilan. Panti ini merupakan amal usaha sosial ‘Aisyiyah yang berlandaskan semangat Surah Al-Ma’un.\r\n\r\nMenurut Profil Singkat PAYPA 2026, Kementerian Sosial RI memberikan akreditasi B untuk periode 5 Desember 2025 hingga 5 Desember 2028.",
+      "sejarah": "Oktober 1958 — PAYPA memulai kegiatannya di Surakarta. Pada tahun-tahun awal, panti beberapa kali berpindah tempat.\r\n20 Juli 1964 — Panti mulai menempati rumah wakaf di Jalan Sam Ratulangi No. 34.\r\n1968 — Pimpinan Daerah ‘Aisyiyah Surakarta menyerahkan pengelolaan PAYPA kepada Pimpinan Cabang ‘Aisyiyah Kottabarat.\r\n1972–1978 — Pengurus membeli tanah dan menerima wakaf untuk perluasan asrama di Jalan Sam Ratulangi No. 38. Pembangunan dimulai pada 1974 dan gedung dibuka pada 12 November 1978.\r\n1 Juli 2025 — Pembangunan kembali gedung utama dimulai. Bangunan lama diganti dengan gedung dua lantai.\r\n28 Maret 2026 — Ketua Umum PP ‘Aisyiyah, Salmah Orbayinah, meresmikan gedung baru PAYPA Kottabarat.",
+      "visi": "Berusaha lebih meningkatkan pendidikan, kesehatan, dan kedisiplinan bagi anak-anak asuh di dalam maupun di luar panti.\r\nMenanamkan rasa disiplin dan tanggung jawab pada anak asuh dalam pendidikan sekolah, agama, kebersihan, dan ketertiban lingkungan di panti asuhan. Pembinaan dipimpin oleh ketua regu masing-masing dan diawasi oleh Bapak/Ibu pengasuh.",
+      "misi": "Meningkatkan pendidikan keagamaan melalui pengajian, pendidikan akhlak, budi pekerti, dan Kemuhammadiyahan. Memperdalam bacaan Al-Qur’an, mengadakan diskusi dan penataran agama, serta mendatangkan guru tahsin, hadis, dan qiraah.\r\nMeningkatkan kemampuan dalam bidang studi, kesenian, dan olahraga melalui les tambahan, antara lain bahasa Inggris, matematika, dan komputer. Mendatangkan pelatih rebana atau hadroh dan Tapak Suci.\r\nMeningkatkan keterampilan agar anak mandiri melalui latihan menjahit, menyulam, memasak, membuat kue dan makanan ringan, memotong rambut, merawat diri, membuat telur asin dan botok telur asin, serta merangkai buket dan hiasan hantaran.",
+      "alamat": "Jl. Samratulangi No.38, Manahan, Kec. Banjarsari, Kota Surakarta, Jawa Tengah 57139.",
+      "telepon": "081329707508",
+      "email": "paypacabangkottabarat@gmail.com",
+      "jam": "Senin - Minggu, 05.00–21.30 WIB",
+      "jumlah_anak": 45,
+      "hero": "Profil-1.jpeg",
+      "kredit": "",
+      "label1": "Awal kegiatan PAYPA",
+      "nilai1": "1958",
+      "label2": "Lahan perluasan asrama",
+      "nilai2": "800 m²",
+      "label3": "Gedung utama baru",
+      "nilai3": "2 lantai"
+    }
+  ],
+  "Pengurus": [
+    {
+      "id": 1,
+      "nama": "Pimpinan Cabang ‘Aisyiyah Kotta Barat Surakarta",
+      "urutan": 1,
+      "jabatan": "Pelindung",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    },
+    {
+      "id": 2,
+      "nama": "Ibu Siti Makmuroh",
+      "urutan": 2,
+      "jabatan": "Penasihat",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    },
+    {
+      "id": 3,
+      "nama": "Ibu Dra. Lilis Vivi Prikalisih",
+      "urutan": 3,
+      "jabatan": "Ketua",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    },
+    {
+      "id": 4,
+      "nama": "Ibu Zumana Masriyaturrahma A",
+      "urutan": 4,
+      "jabatan": "Wakil Ketua",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    },
+    {
+      "id": 5,
+      "nama": "Bp. Achmad Budi Y",
+      "urutan": 5,
+      "jabatan": "Sekretaris I",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    },
+    {
+      "id": 6,
+      "nama": "Ibu Isna Fahmi Uswati",
+      "urutan": 6,
+      "jabatan": "Sekretaris II",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    },
+    {
+      "id": 7,
+      "nama": "Ibu Ratmi Sumedi",
+      "urutan": 7,
+      "jabatan": "Bendahara I",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    },
+    {
+      "id": 8,
+      "nama": "Ibu Agustine Kusuma",
+      "urutan": 8,
+      "jabatan": "Bendahara II",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    },
+    {
+      "id": 9,
+      "nama": "Bp. Ponco",
+      "urutan": 9,
+      "jabatan": "Pendidikan",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    },
+    {
+      "id": 10,
+      "nama": "Ibu Siti Romlah",
+      "urutan": 10,
+      "jabatan": "Kerohanian",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    },
+    {
+      "id": 11,
+      "nama": "Bp. Ponco",
+      "urutan": 11,
+      "jabatan": "Humas / Jompo",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    },
+    {
+      "id": 12,
+      "nama": "Bp. Yudi",
+      "urutan": 12,
+      "jabatan": "Logistik",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    },
+    {
+      "id": 13,
+      "nama": "Bp. Tony",
+      "urutan": 13,
+      "jabatan": "P. Umum",
+      "periode": "1 Juni 2024 – 31 Mei 2027",
+      "foto": ""
+    }
+  ],
+  "Layanan": [
+    {
+      "id": 1,
+      "nama": "Bimbingan belajar",
+      "urutan": 1,
+      "slug": "bimbingan-belajar",
+      "ringkasan": "Pendampingan pelajaran sekolah, dari matematika hingga bahasa Inggris.",
+      "gambar": "Layanan-1.jpg",
+      "kredit": "",
+      "deskripsi": "PAYPA mendukung pendidikan formal dengan mendatangkan guru les dan memfasilitasi pelajaran tambahan di sekolah. Materi untuk jenjang menengah mencakup matematika, bahasa Inggris, dan komputer."
+    },
+    {
+      "id": 2,
+      "nama": "Al-Qur’an dan akhlak",
+      "urutan": 2,
+      "slug": "al-quran-dan-akhlak",
+      "ringkasan": "Belajar memperbaiki bacaan Al-Qur’an dan membahas penerapan akhlak sehari-hari.",
+      "gambar": "",
+      "kredit": "",
+      "deskripsi": "Tahsin, qiraah, dan hafalan menjadi bagian dari pembelajaran Al-Qur’an di PAYPA. Kajian hadis, tafsir, budi pekerti, dan Kemuhammadiyahan melengkapi kegiatan ini."
+    },
+    {
+      "id": 3,
+      "nama": "Keterampilan dan wirausaha",
+      "urutan": 3,
+      "slug": "keterampilan-dan-wirausaha",
+      "ringkasan": "Praktik mengolah telur asin, membuat kue kering, dan merangkai hantaran.",
+      "gambar": "",
+      "kredit": "",
+      "deskripsi": "Di kelas memasak, peserta belajar membuat telur asin, botok telur asin, puding, dan aneka kue. Di kelas kerajinan, peserta menjahit, menyulam, serta menata buket dan hantaran. Kegiatan ini memberi bekal untuk merintis usaha mandiri."
+    },
+    {
+      "id": 4,
+      "nama": "Seni dan kreativitas digital",
+      "urutan": 4,
+      "slug": "seni-dan-kreativitas-digital",
+      "ringkasan": "Ruang berkarya lewat hadroh, batik, fotografi, dan penulisan cerpen.",
+      "gambar": "",
+      "kredit": "",
+      "deskripsi": "Kegiatan seni mencakup latihan rebana dan hadroh, membatik, serta membuat motif dengan teknik ecoprint. Pelatihan menulis cerpen, fotografi untuk media sosial, dan desain di Canva memberi kesempatan untuk menyampaikan gagasan melalui tulisan dan gambar."
+    },
+    {
+      "id": 5,
+      "nama": "Olahraga dan kesehatan",
+      "urutan": 5,
+      "slug": "olahraga-dan-kesehatan",
+      "ringkasan": "Latihan Tapak Suci, renang, tenis meja, dan kegiatan luar ruang.",
+      "gambar": "",
+      "kredit": "",
+      "deskripsi": "PAYPA memadukan latihan bela diri dengan kegiatan rekreasi seperti bersepeda, senam, dan jalan sehat. Peserta juga dapat berlatih renang dan tenis meja."
+    },
+    {
+      "id": 6,
+      "nama": "Kunjungan edukatif",
+      "urutan": 6,
+      "slug": "kunjungan-edukatif",
+      "ringkasan": "Mengenal layanan publik dan sejarah Surakarta melalui kunjungan langsung.",
+      "gambar": "",
+      "kredit": "",
+      "deskripsi": "Di kantor pemadam kebakaran Surakarta, peserta mengenal tugas petugas dan cara menanggulangi kebakaran. Kunjungan ke Pura Mangkunegaran memperkenalkan sejarah setempat dan budaya Jawa."
+    }
+  ],
+  "Berita": [
+    {
+      "id": 5,
+      "slug": "asah-kreativitas-anak-melalui-pelatihan-ecoprint",
+      "ringkasan": "Anak-anak Panti Asuhan Yatim Putri ‘Aisyiyah Kottabarat belajar mengolah bahan alami menjadi karya seni bernilai melalui pelatihan ecoprint untuk meningkatkan kreativitas dan kemandirian.",
+      "gambar": "Berita-5.jpg",
+      "kredit": "",
+      "judul": "Asah Kreativitas Anak melalui Pelatihan Ecoprint",
+      "isi": "Panti Asuhan Yatim Putri ‘Aisyiyah Kottabarat mengadakan pelatihan membuat ecoprint untuk meningkatkan kreativitas dan keterampilan anak-anak dengan memanfaatkan bahan alami seperti daun dan bunga untuk menghasilkan motif unik pada kain.\r\n\r\nMelalui kegiatan ini, anak-anak diharapkan dapat mengembangkan kreativitas, meningkatkan kepedulian terhadap lingkungan, serta memperoleh keterampilan yang berpotensi menjadi bekal berwirausaha di masa depan.",
+      "tanggal": "2026-11-09",
+      "status": "terbit"
+    },
+    {
+      "id": 6,
+      "slug": "kunjungan-edukatif-ke-kantor-damkar-surakarta",
+      "ringkasan": "Anak-anak Panti Asuhan Yatim Putri ‘Aisyiyah Kottabarat mengenal tugas petugas DAMKAR serta cara pencegahan dan penanggulangan kebakaran.",
+      "gambar": "Berita-6.jpg",
+      "kredit": "",
+      "judul": "Kunjungan Edukatif ke Kantor DAMKAR Surakarta",
+      "isi": "Anak-anak Panti Asuhan Yatim Putri ‘Aisyiyah Kottabarat melakukan kunjungan edukatif ke Kantor Pemadam Kebakaran (DAMKAR) Surakarta untuk mengenal lebih dekat tugas dan tanggung jawab petugas pemadam kebakaran.\r\n\r\nKegiatan ini memberikan pengetahuan mengenai bahaya kebakaran, upaya pencegahan, serta langkah-langkah penanggulangan kebakaran. Melalui kunjungan ini, anak-anak diharapkan semakin memahami pentingnya menjaga keselamatan dan meningkatkan kesiapsiagaan dalam menghadapi situasi darurat.",
+      "tanggal": "2026-08-29",
+      "status": "terbit"
+    },
+    {
+      "id": 9,
+      "slug": "menjaga-kebugaran-dan-kebersamaan-melalui-bersepeda-bersama",
+      "ringkasan": "Anak-anak Panti Asuhan Yatim Putri ‘Aisyiyah Kottabarat mengikuti kegiatan bersepeda bersama untuk menjaga kesehatan dan mempererat kebersamaan.",
+      "gambar": "Berita-9.jpg",
+      "kredit": "",
+      "judul": "Menjaga Kebugaran dan Kebersamaan melalui Bersepeda Bersama",
+      "isi": "Panti Asuhan Yatim Putri ‘Aisyiyah Kottabarat mengadakan kegiatan bersepeda bersama sebagai salah satu aktivitas olahraga dan rekreasi bagi anak-anak.\r\n\r\nMelalui kegiatan ini, anak-anak diharapkan dapat membiasakan pola hidup sehat, meningkatkan kebugaran jasmani, serta mempererat hubungan kekeluargaan dalam suasana yang menyenangkan.",
+      "tanggal": "2026-08-02",
+      "status": "terbit"
+    },
+    {
+      "id": 8,
+      "slug": "melestarikan-budaya-melalui-pelatihan-membatik",
+      "ringkasan": "Anak-anak Panti Asuhan Yatim Putri ‘Aisyiyah Kottabarat mengikuti pelatihan membatik untuk mengembangkan kreativitas sekaligus mengenal warisan budaya Indonesia.",
+      "gambar": "Berita-8.jpg",
+      "kredit": "",
+      "judul": "Melestarikan Budaya melalui Pelatihan Membatik",
+      "isi": "Panti Asuhan Yatim Putri ‘Aisyiyah Kottabarat mengadakan pelatihan membatik sebagai sarana pengembangan keterampilan dan pengenalan seni budaya tradisional kepada anak-anak.\r\n\r\nMelalui kegiatan ini, anak-anak diharapkan dapat meningkatkan kreativitas, ketelitian, dan kesabaran serta menumbuhkan rasa cinta terhadap batik sebagai salah satu warisan budaya Indonesia.",
+      "tanggal": "2026-06-14",
+      "status": "terbit"
+    },
+    {
+      "id": 7,
+      "slug": "semarak-idul-adha-2026-penyembelihan-hewan-kurban",
+      "ringkasan": "Panti Asuhan Yatim Putri ‘Aisyiyah Kottabarat memperingati Hari Raya Iduladha dengan kegiatan penyembelihan hewan kurban sebagai wujud rasa syukur dan kepedulian terhadap sesama.",
+      "gambar": "Berita-7.jpg",
+      "kredit": "",
+      "judul": "Semarak Idul Adha 2026 - Penyembelihan Hewan Kurban",
+      "isi": "Dalam rangka memperingati Hari Raya Iduladha, Panti Asuhan Yatim Putri ‘Aisyiyah Kottabarat melaksanakan kegiatan penyembelihan hewan kurban dengan semangat kebersamaan dan gotong royong.\r\n\r\nMelalui kegiatan ini, anak-anak diharapkan dapat memahami makna pengorbanan, keikhlasan, serta pentingnya berbagi kepada sesama sebagaimana yang diteladankan oleh Nabi Ibrahim AS dan Nabi Ismail AS.",
+      "tanggal": "2026-05-27",
+      "status": "terbit"
+    },
+    {
+      "id": 1,
+      "slug": "gedung-baru-pay-putri-kottabarat-diresmikan-di-manahan",
+      "ringkasan": "Peresmian berlangsung pada 28 Maret 2026 bersama acara halalbihalal cabang Kottabarat.",
+      "gambar": "Berita-1.jpeg",
+      "kredit": "Dokumentasi PAYPA Cabang Kottabarat, Profil Singkat 2026",
+      "judul": "Gedung baru PAY Putri Kottabarat diresmikan di Manahan",
+      "isi": "Salmah Orbayinah, Ketua Umum PP ‘Aisyiyah, menandatangani prasasti gedung baru panti di Jalan Samratulangi, Surakarta. Kegiatan pada Sabtu, 28 Maret 2026 itu juga mempertemukan keluarga Muhammadiyah dan ‘Aisyiyah Kottabarat dalam acara halalbihalal.\n\nSumber berita: Suara ‘Aisyiyah, 30 Maret 2026.",
+      "tanggal": "2026-03-30",
+      "status": "terbit"
+    },
+    {
+      "id": 10,
+      "slug": "meriahkan-festival-ramadan-dengan-penampilan-rebana-paypa-kottabarat",
+      "ringkasan": "Anak-anak Panti Asuhan Yatim Putri ‘Aisyiyah Kottabarat turut memeriahkan Festival Ramadan melalui penampilan seni rebana.",
+      "gambar": "Berita-10.jpg",
+      "kredit": "",
+      "judul": "Meriahkan Festival Ramadan dengan Penampilan Rebana PAYPA Kottabarat",
+      "isi": "Anak-anak Panti Asuhan Yatim Putri ‘Aisyiyah Kottabarat menampilkan kesenian rebana dalam kegiatan Festival Ramadan sebagai bentuk partisipasi dalam menyemarakkan bulan suci Ramadan.\r\n\r\nMelalui penampilan ini, anak-anak diharapkan dapat mengembangkan bakat, meningkatkan kepercayaan diri, serta menumbuhkan kecintaan terhadap seni dan budaya Islami.",
+      "tanggal": "2026-03-07",
+      "status": "terbit"
+    }
+  ],
+  "Agenda": [
+    {
+      "id": 1,
+      "nama": "Peringatan Isra Mikraj Nabi Muhammad SAW",
+      "mulai": "2027-01-05T13:30:00Z",
+      "tempat": "Panti Asuhan Yatim Putri Aisyiyah Cabang Kotta Barat",
+      "keterangan": "Agenda besar umat Islam terdekat adalah peringatan Isra Mikraj Nabi Muhammad SAW pada Selasa, 5 Januari 2027"
+    },
+    {
+      "id": 2,
+      "nama": "Kajian Rutin Bulanan",
+      "mulai": "2026-12-20T12:30:00Z",
+      "tempat": "Panti Asuhan Yatim Putri Aisyiyah Cabang Kotta Barat",
+      "keterangan": "Kajian ini selalu diselenggarakan tiap bulannya"
+    }
+  ],
+  "Tautan": [
+    {
+      "id": 1,
+      "nama": "Muhammadiyah Solo",
+      "urutan": 1,
+      "url": "https://muhammadiyahsolo.com/"
+    },
+    {
+      "id": 2,
+      "nama": "PP Muhammadiyah",
+      "urutan": 2,
+      "url": "https://muhammadiyah.or.id/"
+    },
+    {
+      "id": 3,
+      "nama": "PP ‘Aisyiyah",
+      "urutan": 3,
+      "url": "https://aisyiyah.or.id/"
+    }
+  ],
+  "KegiatanRutin": [
+    {
+      "id": 1,
+      "kategori": "Pelayanan dan pendidikan",
+      "nama": "Pendidikan formal",
+      "frekuensi": "Sesuai jadwal sekolah",
+      "urutan": 10,
+      "aktif": true
+    },
+    {
+      "id": 2,
+      "kategori": "Pelayanan dan pendidikan",
+      "nama": "Pendidikan mental dan budi pekerti",
+      "frekuensi": "2 kali seminggu",
+      "urutan": 20,
+      "aktif": true
+    },
+    {
+      "id": 3,
+      "kategori": "Pelayanan dan pendidikan",
+      "nama": "Olahraga",
+      "frekuensi": "1 kali seminggu",
+      "urutan": 30,
+      "aktif": true
+    },
+    {
+      "id": 4,
+      "kategori": "Pelayanan dan pendidikan",
+      "nama": "Pramuka dan Hizbul Wathan",
+      "frekuensi": "Sesuai jadwal sekolah",
+      "urutan": 40,
+      "aktif": true
+    },
+    {
+      "id": 5,
+      "kategori": "Kesehatan, olahraga, dan kesenian",
+      "nama": "Tapak Suci",
+      "frekuensi": "1 kali seminggu",
+      "urutan": 50,
+      "aktif": true
+    },
+    {
+      "id": 6,
+      "kategori": "Kesehatan, olahraga, dan kesenian",
+      "nama": "Jalan sehat dan bersepeda",
+      "frekuensi": "2 minggu sekali",
+      "urutan": 60,
+      "aktif": true
+    },
+    {
+      "id": 7,
+      "kategori": "Kesehatan, olahraga, dan kesenian",
+      "nama": "Berenang",
+      "frekuensi": "1 kali sebulan",
+      "urutan": 70,
+      "aktif": true
+    },
+    {
+      "id": 8,
+      "kategori": "Kesehatan, olahraga, dan kesenian",
+      "nama": "Tenis meja",
+      "frekuensi": "",
+      "urutan": 80,
+      "aktif": true
+    },
+    {
+      "id": 9,
+      "kategori": "Kesehatan, olahraga, dan kesenian",
+      "nama": "Rebana dan hadroh",
+      "frekuensi": "1 kali seminggu",
+      "urutan": 90,
+      "aktif": true
+    },
+    {
+      "id": 10,
+      "kategori": "Pembinaan mental dan spiritual",
+      "nama": "Budi pekerti",
+      "frekuensi": "1 kali seminggu",
+      "urutan": 100,
+      "aktif": true
+    },
+    {
+      "id": 11,
+      "kategori": "Pembinaan mental dan spiritual",
+      "nama": "Pendidikan akhlak",
+      "frekuensi": "1 kali seminggu",
+      "urutan": 110,
+      "aktif": true
+    },
+    {
+      "id": 12,
+      "kategori": "Pembinaan mental dan spiritual",
+      "nama": "Hafalan Al-Qur’an",
+      "frekuensi": "Setiap hari",
+      "urutan": 120,
+      "aktif": true
+    },
+    {
+      "id": 13,
+      "kategori": "Pembinaan mental dan spiritual",
+      "nama": "Hadis dan tafsir",
+      "frekuensi": "Setiap hari",
+      "urutan": 130,
+      "aktif": true
+    },
+    {
+      "id": 14,
+      "kategori": "Pembinaan mental dan spiritual",
+      "nama": "Kuliah subuh dan kajian pagi",
+      "frekuensi": "1 kali seminggu",
+      "urutan": 140,
+      "aktif": true
+    },
+    {
+      "id": 15,
+      "kategori": "Pendidikan dan kewirausahaan",
+      "nama": "Matematika",
+      "frekuensi": "1 kali seminggu",
+      "urutan": 150,
+      "aktif": true
+    },
+    {
+      "id": 16,
+      "kategori": "Pendidikan dan kewirausahaan",
+      "nama": "Bahasa Inggris",
+      "frekuensi": "1 kali seminggu",
+      "urutan": 160,
+      "aktif": true
+    },
+    {
+      "id": 17,
+      "kategori": "Pendidikan dan kewirausahaan",
+      "nama": "Memasak dan membuat kue",
+      "frekuensi": "1 kali seminggu",
+      "urutan": 170,
+      "aktif": true
+    },
+    {
+      "id": 18,
+      "kategori": "Pendidikan dan kewirausahaan",
+      "nama": "Menyulam dan menjahit",
+      "frekuensi": "1 kali seminggu",
+      "urutan": 180,
+      "aktif": true
+    },
+    {
+      "id": 19,
+      "kategori": "Pendidikan dan kewirausahaan",
+      "nama": "Pembuatan telur asin dan suvenir hantaran pernikahan",
+      "frekuensi": "",
+      "urutan": 190,
+      "aktif": true
+    }
+  ],
+  "FotoSorotan": [
+    {
+      "id": 1,
+      "gambar": "FotoSorotan-1.jpg",
+      "nama": "Rebana",
+      "kredit": "",
+      "urutan": 0,
+      "aktif": true
+    },
+    {
+      "id": 2,
+      "gambar": "FotoSorotan-2.jpg",
+      "nama": "ECHOPRINT",
+      "kredit": "",
+      "urutan": 2,
+      "aktif": true
+    }
+  ]
+}
