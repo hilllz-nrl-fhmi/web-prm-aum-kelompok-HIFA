@@ -1,3 +1,4 @@
+from django.core.exceptions import ValidationError
 from django.db import models as m
 from django.utils import timezone
 from django.utils.text import slugify
@@ -53,9 +54,22 @@ class Profil(m.Model):
     label3 = teks()
     nilai3 = teks()
 
+    akreditasi_predikat = m.CharField("Predikat akreditasi", max_length=30, blank=True)
+    akreditasi_lembaga = m.CharField("Lembaga penerbit", max_length=200, blank=True)
+    akreditasi_nomor = m.CharField("Nomor sertifikat akreditasi", max_length=120, blank=True)
+    akreditasi_mulai = m.DateField("Tanggal mulai akreditasi", null=True, blank=True)
+    akreditasi_sampai = m.DateField("Masa berlaku akreditasi sampai", null=True, blank=True)
+
+    akreditasi_gambar = m.ImageField("Foto sertifikat akreditasi", upload_to="akreditasi/", blank=True, null=True)
+
     class Meta:
         verbose_name_plural = "Profil Panti"
         constraints = [m.CheckConstraint(condition=m.Q(id=1), name="profil_tunggal")]
+
+    def clean(self):
+        super().clean()
+        if self.akreditasi_mulai and self.akreditasi_sampai and self.akreditasi_sampai < self.akreditasi_mulai:
+            raise ValidationError({"akreditasi_sampai": "Tanggal berakhir tidak boleh sebelum tanggal mulai."})
 
     def __str__(self):
         return self.nama

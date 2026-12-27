@@ -36,7 +36,8 @@ class Command(BaseCommand):
                     if isinstance(field, ImageField):
                         filename = ""
                         if val:
-                            filename = f"{name}-{obj.pk}{Path(val.name).suffix}"
+                            suffix = "-akreditasi" if field.name == "akreditasi_gambar" else ""
+                            filename = f"{name}-{obj.pk}{suffix}{Path(val.name).suffix}"
                             with (
                                 val.open("rb") as src,
                                 (target / filename).open("wb") as dest,

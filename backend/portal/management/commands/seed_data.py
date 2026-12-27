@@ -65,11 +65,11 @@ class Command(BaseCommand):
                         continue
                     obj = old
                     for key, value in row.items():
-                        if key != "hero" and (key in original or not getattr(old, key)):
+                        if key not in ("hero", "akreditasi_gambar") and (key in original or not getattr(old, key)):
                             setattr(obj, key, value)
                 else:
                     obj = model(**row)
-                for key in ("foto", "gambar", "hero"):
+                for key in ("foto", "gambar", "hero", "akreditasi_gambar"):
                     if row.get(key):
                         path = folder / Path(row[key]).name
                         if not path.is_file():
