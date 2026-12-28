@@ -1,292 +1,257 @@
+# Website PAYPA Kottabarat — Tugas 2 Pemrograman Web berbasis Framework
 
-# Website PAYPA Kottabarat | HIFA
+## Identitas Kelompok
 
-Website Panti Asuhan Yatim Putri ‘Aisyiyah Cabang Kottabarat Surakarta.
+**Mata kuliah:** Pemrograman Web berbasis Framework (TIF1336)
 
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+**Kelompok:** HIFA
 
-**Tugas 2 — Pemrograman Web berbasis Framework (TIF1336)**  
-Teknik Informatika — Universitas Muhammadiyah Surakarta  
-2026
+**PRM/AUM yang dipilih:** Panti Asuhan Yatim Putri ‘Aisyiyah Cabang Kottabarat Surakarta
 
-## 1. Anggota Kelompok
-
-| Nama | NIM | GitHub |
-|---|---|---|
-| Hilal Nurul Fahmi | L200240179 | [hilllz-nrl-fhmi](https://github.com/hilllz-nrl-fhmi) |
-| Fais Bayu Saputra | L200240171 | [Fais1707](https://github.com/Fais1707) |
-
-## 2. Profil AUM
-
-| Informasi | Keterangan |
+| Anggota | NIM |
 |---|---|
-| Nama | Panti Asuhan Yatim Putri ‘Aisyiyah Cabang Kottabarat Surakarta |
-| Jenis | AUM Sosial |
-| Organisasi induk | Pimpinan Cabang ‘Aisyiyah Kottabarat |
-| Wilayah | Manahan, Banjarsari, Surakarta, Jawa Tengah |
-| Tahun berdiri | 1958 |
+| Hilal Nurul Fahmi | L200240179 |
+| Fais Bayu Saputra | L200240171 |
 
-Website ini dikembangkan sebagai media informasi digital PAYPA Kottabarat yang menyediakan profil lembaga, program pelayanan, berita, agenda, kontak, serta dashboard pengurus untuk mengelola konten secara mandiri.
+**Teknologi yang digunakan:**
+- Backend: Django dan Django REST Framework dengan uv sebagai pengelola dependensi.
+- Frontend: Vite, React, React Router, dan CSS.
+- Database: SQLite untuk pengembangan lokal dan PostgreSQL untuk produksi.
+- Penyimpanan gambar: Neon Object Storage.
+- Container: Docker Compose.
+- Otomatisasi: GitHub Actions.
 
-## 3. Live Demo
+## Implementasi PAYPA Kottabarat
 
-| Layanan | URL |
-|---|---|
-| Website | [paypa-kottabarat.faiyu.my.id](https://paypa-kottabarat.faiyu.my.id/) |
-| REST API | [URL Backend]/api/ |
-| Swagger UI | [URL Backend]/api/docs/ |
-| Dashboard Pengurus | [Dashboard](https://paypa-kottabarat.faiyu.my.id/kelola) |
-| Video Demo | [Link video] |
+Objek yang kami pilih adalah **Panti Asuhan Yatim Putri ‘Aisyiyah Cabang Kottabarat Surakarta (PAYPA Kottabarat)**, salah satu Amal Usaha Muhammadiyah di bidang sosial yang berada di bawah Pimpinan Cabang ‘Aisyiyah Kottabarat Surakarta. Panti ini beralamat di Jl. Sam Ratulangi No. 38, Manahan, Kecamatan Banjarsari, Kota Surakarta, Jawa Tengah.
 
-## 4. Sumber Data dan Perizinan
+PAYPA Kottabarat telah menjalankan kegiatan pengasuhan sejak Oktober 1958. Kegiatan yang diselenggarakan meliputi bimbingan belajar, pembinaan keagamaan, pelatihan keterampilan dan kewirausahaan, kesenian, olahraga, serta kunjungan edukatif.
 
-| Data | Sumber | Tanggal Pengambilan |
+Melalui website ini, masyarakat dapat melihat profil dan sejarah panti, susunan pengurus, akreditasi, program pelayanan, dokumentasi kegiatan, berita, dan agenda. Masyarakat juga dapat mengirimkan pesan melalui halaman kontak.
+
+Pengurus dapat memperbarui informasi tersebut melalui [dashboard pengurus](https://paypa-kottabarat.faiyu.my.id/kelola) setelah melakukan login.
+
+### Sumber data dan perizinan
+
+| Data dan aset | Sumber | Tanggal akses atau terima |
 |---|---|---|
-| Profil dan sejarah | Profil Singkat PAYPA 2026 | [Tanggal] |
-| Visi dan misi | [Sumber] | [Tanggal] |
-| Susunan pengurus | [Sumber] | [Tanggal] |
-| Program dan kegiatan | [Sumber] | [Tanggal] |
-| Berita | Suara ‘Aisyiyah dan [sumber lainnya] | [Tanggal] |
-| Foto dan logo | [Sumber] | [Tanggal] |
-| Akreditasi | [Sumber dokumen] | [Tanggal] |
+| Profil dan sejarah panti | Dokumen Profil Singkat PAYPA 2026 | 11-12-2026 |
+| Visi dan misi | Dokumen Profil Singkat PAYPA 2026 | 11-12-2026 |
+| Susunan pengurus periode 2024–2027 | Dokumen Profil Singkat PAYPA 2026 | 11-12-2026 |
+| Program pelayanan dan kegiatan rutin | Dokumen PAYPA | 11-12-2026l |
+| Berita peresmian gedung baru PAYPA | Suara ‘Aisyiyah, 30 Maret 2026 | 11-12-2026 |
+| Berita dan dokumentasi kegiatan | Dokumen PAYPA 2026 | 11-12-2026l |
+| Foto gedung |Foto langsung lokasi | 11-12-2026 |
+|logo PAYPA | Google Maps/dokumenPAYPA | 11-12-2026 |
+| Sertifikat akreditasi | Kementerian Sosial RI No. 1233.SA-LKS.B/2025 | 11-12-2026 |
+| Alamat dan kontak sekretariat | Langsung dari pengurus Panti | 11-12-2026 |
 
-**Pengurus pemberi izin:** [Nama dan jabatan]
+Izin penggunaan data dan dokumentasi diberikan oleh **Bapak Yudi dan Administrasi Tata Usaha dan Logistik**.
 
-Publikasi data dan dokumentasi memperhatikan privasi pengurus serta anak asuh. Dokumen izin disampaikan secara terpisah dan tidak diunggah ke repository publik.
+Data awal website disimpan pada direktori [`backend/data/`](backend/data/) dan dapat dimasukkan ke database menggunakan perintah `seed_data`.
 
-## 5. Kontribusi Anggota
+Bukti perizinan dan akun demo staf untuk penilaian dikumpulkan secara terpisah melalui Google Classroom. Informasi pribadi anak asuh tidak dicantumkan dalam dokumentasi proyek.
 
-| Komponen | Hilal | Fais |
-|---|---|---|
-| Pengumpulan data | [Kontribusi] | [Kontribusi] |
-| Backend dan database | [Kontribusi] | [Kontribusi] |
-| Frontend dan UI/UX | [Kontribusi] | [Kontribusi] |
-| Docker dan deployment | [Kontribusi] | [Kontribusi] |
-| Testing dan dokumentasi | [Kontribusi] | [Kontribusi] |
 
-Riwayat kontribusi: [GitHub Commits](https://github.com/hilllz-nrl-fhmi/web-prm-aum-kelompok-HIFA/commits/master/).
+### Kontribusi anggota
 
-### Penggunaan Ulang Kode Tugas 1
-
-[Isi bagian kode yang digunakan kembali dan URL repository asal. Apabila tidak ada, tulis bahwa tidak menggunakan ulang kode Tugas 1.]
-
-## 6. Technology Stack dan Arsitektur
-
-| Komponen | Teknologi |
+| Anggota | Kontribusi |
 |---|---|
-| Frontend | React, Vite, React Router |
-| Backend | Django, Django REST Framework |
-| Autentikasi | DRF Token Authentication |
-| Database lokal | SQLite |
-| Database Docker | PostgreSQL 17 |
-| Database produksi | [Neon/Supabase] |
-| Object Storage | [Platform storage] |
-| Container | Docker Compose |
-| CI/CD | GitHub Actions |
-| Domain | DewaBiz |
+| Hilal Nurul Fahmi | Konfigurasi Backend |
+| Fais Bayu Saputra | Konfigurasi Frontend |
+
+Riwayat pengerjaan dapat dilihat melalui [commit repository HIFA](https://github.com/hilllz-nrl-fhmi/web-prm-aum-kelompok-HIFA/commits/master/).
+
+### Arsitektur dan URL produksi
 
 ```mermaid
-flowchart TD
-    A[Browser Pengunjung dan Pengurus]
-    B["Frontend - React + Vite<br/>paypa-kottabarat.faiyu.my.id<br/>[Platform hosting]"]
-    C["Backend - Django REST Framework<br/>[Domain API]<br/>[Platform hosting]"]
-    D[("PostgreSQL<br/>[Neon/Supabase]")]
-    E[("Object Storage<br/>[Platform storage]")]
-
-    A <-->|HTTPS| B
-    B <-->|REST API - JSON| C
-    C <--> D
-    C <--> E
+flowchart LR
+    Browser --> FE["React dan Vite<br/>[Platform frontend]<br/>paypa-kottabarat.faiyu.my.id"]
+    FE --> API["Django REST Framework<br/>[Platform backend]<br/>[Domain API]"]
+    API --> DB["PostgreSQL<br/>[Platform database]"]
+    API --> Media["Neon Object Storage<br/>paypa-media"]
+    Browser -->|Akses gambar| Media
 ```
 
-## 7. Struktur Repository dan Menjalankan Project Secara Lokal
+| Komponen | URL atau layanan | Alasan penggunaan |
+|---|---|---|
+| Frontend | PAYPA Kottabarat https://paypa-kottabarat.faiyu.my.id/ di Vercel | Memudahkan deployment hasil build Vite, integrasi dengan GitHub, dan penggunaan domain pribadi. |
+| Backend | Django REST API https://paypa-kottabarat-api.vercel.app/api/  di Vercel | Frontend dan backend dapat dikelola dalam satu platform dengan konfigurasi deployment terpisah. |
+| Dokumentasi API | Swagger UI  https://paypa-kottabarat-api.vercel.app/api/docs/ dan OpenAPI Schema https://paypa-kottabarat-api.vercel.app/api/schema/ | Memudahkan pemeriksaan dan pengujian endpoint REST API menggunakan drf-spectacular. |
+| Database | PostgreSQL | Menyimpan data profil, pengurus, program, berita, agenda, dan pesan masuk. |
+| Penyimpanan media | Neon Object Storage dengan bucket `paypa-media` | Menyimpan gambar secara terpisah dari aplikasi sehingga tidak hilang ketika dilakukan deployment ulang. |
 
-Project menggunakan arsitektur monorepo dengan frontend dan backend yang terpisah dalam satu repository.
+Frontend dan backend menggunakan dua project Vercel dalam satu repository GitHub. Direktori `frontend/` digunakan untuk aplikasi React, sedangkan direktori `backend/` digunakan untuk Django REST Framework
+
+
+### Domain dan DNS
+
+Kami menggunakan domain pribadi `faiyu.my.id` yang didaftarkan melalui **DewaBiz**. Website PAYPA Kottabarat ditempatkan pada subdomain `paypa-kottabarat.faiyu.my.id` dan dapat diakses melalui HTTPS.
+
+| Nama DNS | Jenis | Target | TTL |
+|---|---|---|---|
+| `paypa-kottabarat.faiyu.my.id` | CNAME | 9781fc4a49f78200.vercel-dns-017.com. | 3600 detik |
+
+### Struktur repository
+
+Frontend dan backend berada dalam satu repository dengan struktur utama sebagai berikut.
 
 ```text
 web-prm-aum-kelompok-HIFA/
 ├── .github/
-│   └── workflows/          # Konfigurasi CI/CD
+│   └── workflows/          # GitHub Actions
 ├── backend/
 │   ├── config/             # Konfigurasi Django
-│   ├── portal/             # Aplikasi dan REST API
-│   ├── data/               # Data awal dan aset pendukung
-│   ├── .env.example        # Template environment backend
-│   ├── .dockerignore
-│   ├── .python-version
+│   ├── portal/             # Model, admin, dan REST API
+│   ├── data/               # Data awal dan gambar
+│   ├── .env.example
 │   ├── Dockerfile
 │   ├── manage.py
-│   ├── pyproject.toml      # Dependensi Python
+│   ├── pyproject.toml
 │   └── uv.lock
 ├── frontend/
 │   ├── public/             # Aset statis
-│   ├── main.jsx            # Komponen utama React
-│   ├── GaleriPAY.jsx       # Komponen galeri
-│   ├── style.css           # Styling website
+│   ├── main.jsx            # Halaman publik dan dashboard
+│   ├── GaleriPAY.jsx       # Galeri foto
+│   ├── style.css
 │   ├── index.html
-│   ├── .env.example        # Template environment frontend
-│   ├── .dockerignore
+│   ├── .env.example
 │   ├── Dockerfile
 │   ├── nginx.conf
 │   ├── package.json
 │   ├── package-lock.json
 │   └── vercel.json
-├── compose.yaml            # Konfigurasi Docker Compose
+├── compose.yaml
 ├── .gitignore
 └── README.md
 ```
 
-### Clone Repository
+### Menjalankan dengan Docker Compose
+
+Pastikan Docker Desktop sudah berjalan. Clone repository dan jalankan perintah berikut dari direktori utama proyek.
 
 ```bash
 git clone https://github.com/hilllz-nrl-fhmi/web-prm-aum-kelompok-HIFA.git
 cd web-prm-aum-kelompok-HIFA
-```
-
-### Backend
-
-```powershell
-cd backend
-uv sync
-Copy-Item .env.example .env
-uv run python manage.py migrate
-uv run python manage.py seed_data
-uv run python manage.py createsuperuser
-uv run python manage.py runserver
-```
-
-Backend: http://localhost:8000/api/
-
-Swagger: http://localhost:8000/api/docs/
-
-### Frontend
-
-Buka terminal baru pada direktori utama project.
-
-```powershell
-cd frontend
-npm ci
-Copy-Item .env.example .env
-npm run dev -- --port 3000
-```
-
-Pastikan `VITE_API_URL` pada file `.env` mengarah ke `http://localhost:8000/api/` dan origin frontend lokal diizinkan pada konfigurasi CORS backend.
-
-Frontend: http://localhost:3000/
-
-### Docker Compose
-
-```bash
 docker compose up --build
 ```
 
-Pengisian data awal dan pembuatan superuser:
+Docker Compose menjalankan tiga service, yaitu `db` untuk PostgreSQL 17, `api` untuk Django, dan `web` untuk frontend yang disajikan melalui Nginx.
+
+Pada terminal lain, jalankan perintah berikut untuk mengisi data awal dan membuat akun administrator.
 
 ```bash
 docker compose exec api uv run python manage.py seed_data
 docker compose exec api uv run python manage.py createsuperuser
 ```
 
-Menghentikan container:
+| Layanan | Alamat |
+|---|---|
+| Frontend | http://localhost:3000/ |
+| REST API | http://localhost:8000/api/ |
+| Swagger UI | http://localhost:8000/api/docs/ |
+| Django Admin | http://localhost:8000/admin/ |
+| Login pengurus | http://localhost:3000/masuk |
+
+Database dan gambar unggahan menggunakan volume `database` dan `media` sehingga data tetap tersimpan ketika container dihentikan.
+
+Untuk menghentikan container, jalankan:
 
 ```bash
 docker compose down
 ```
 
-## 8. Environment Variables dan Autentikasi
+### Menjalankan di laptop tanpa Docker
 
-### Backend
+Diperlukan Python, uv, Node.js, dan npm. Perintah berikut menggunakan PowerShell.
 
-Konfigurasi tersedia pada `backend/.env.example`.
+**Backend**
 
-| Variabel | Keterangan |
+```powershell
+cd backend
+uv sync
+Copy-Item .env.example .env
+```
+
+Sesuaikan konfigurasi `.env` dan kosongkan `DATABASE_URL` untuk menggunakan SQLite.
+
+```powershell
+uv run python manage.py migrate
+uv run python manage.py seed_data
+uv run python manage.py createsuperuser
+uv run python manage.py runserver
+```
+
+**Frontend**
+
+Buka terminal baru dari direktori utama repository.
+
+```powershell
+cd frontend
+npm ci
+Copy-Item .env.example .env
+```
+
+Pastikan nilai `VITE_API_URL` pada `frontend/.env` mengarah ke backend lokal.
+
+```env
+VITE_API_URL=http://localhost:8000/api/
+```
+
+Jalankan frontend:
+
+```powershell
+npm run dev -- --port 3000
+```
+
+Website dapat diakses melalui http://localhost:3000/. Pastikan alamat tersebut sudah diizinkan pada `CORS_ALLOWED_ORIGINS` di backend.
+
+### Environment variables
+
+Contoh konfigurasi tersedia pada [`backend/.env.example`](backend/.env.example) dan [`frontend/.env.example`](frontend/.env.example).
+
+| Variabel | Kegunaan |
 |---|---|
 | `SECRET_KEY` | Kunci rahasia Django |
-| `DEBUG` | Mode aplikasi |
-| `ALLOWED_HOSTS` | Host backend |
-| `CSRF_TRUSTED_ORIGINS` | Origin tepercaya |
-| `CORS_ALLOWED_ORIGINS` | Origin frontend yang diizinkan |
-| `DATABASE_URL` | Koneksi database |
-| `AWS_ACCESS_KEY_ID` | Access key storage |
-| `AWS_SECRET_ACCESS_KEY` | Secret key storage |
-| `AWS_STORAGE_BUCKET_NAME` | Nama bucket |
-| `AWS_S3_ENDPOINT_URL` | Endpoint storage |
-| `AWS_S3_REGION_NAME` | Region storage |
-| `AWS_S3_CUSTOM_DOMAIN` | Domain media |
+| `DEBUG` | Pengaturan mode pengembangan dan produksi |
+| `ALLOWED_HOSTS` | Host yang diizinkan mengakses Django |
+| `CSRF_TRUSTED_ORIGINS` | Origin tepercaya untuk CSRF |
+| `CORS_ALLOWED_ORIGINS` | Alamat frontend yang diizinkan mengakses API |
+| `DATABASE_URL` | Koneksi database PostgreSQL |
+| `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY` | Kredensial object storage |
+| `AWS_STORAGE_BUCKET_NAME` | Nama bucket penyimpanan gambar |
+| `AWS_S3_ENDPOINT_URL` | Endpoint Neon Object Storage |
+| `AWS_S3_REGION_NAME` | Region penyimpanan |
+| `AWS_S3_CUSTOM_DOMAIN` | Domain akses media |
 | `PORT` | Port backend |
+| `VITE_API_URL` | Alamat API yang digunakan frontend |
 
-### Frontend
+Konfigurasi produksi menggunakan `DEBUG=False`. Nilai rahasia seperti password database, secret key Django, dan kredensial penyimpanan media harus diatur melalui environment variables pada platform deployment.
 
-Konfigurasi tersedia pada `frontend/.env.example`.
+### Autentikasi pengurus
 
-| Variabel | Keterangan |
-|---|---|
-| `VITE_API_URL` | Base URL REST API |
+Kami menggunakan `TokenAuthentication` bawaan Django REST Framework. Setelah pengurus berhasil login melalui `/masuk`, frontend menyimpan token pada `sessionStorage` dan menyertakannya dalam header `Authorization` saat mengakses endpoint pengelolaan.
 
-### Autentikasi
+Token tetap tersedia ketika halaman dimuat ulang dan umumnya terhapus ketika tab browser ditutup. Penyimpanan ini masih memiliki risiko XSS karena JavaScript yang berjalan pada origin yang sama dapat membaca token.
 
-Aplikasi menggunakan DRF Token Authentication. Token disimpan pada `sessionStorage` dan dikirim melalui header `Authorization: Token <token>`.
+Token bawaan DRF tidak memiliki masa kedaluwarsa otomatis. Apabila API pengelolaan mengembalikan respons `401` atau `403`, frontend menghapus token dan mengarahkan pengguna kembali ke halaman login. Saat logout, frontend juga mengirim permintaan pencabutan token ke backend.
 
-Penyimpanan token pada `sessionStorage` memiliki risiko XSS karena token dapat diakses oleh JavaScript pada origin yang sama.
+### Pengujian
 
-Token DRF tidak memiliki masa kedaluwarsa otomatis secara bawaan. Ketika token tidak valid atau akses pengelolaan ditolak dengan HTTP 401/403, token dihapus dari browser dan pengguna diarahkan kembali ke halaman login.
-
-Seluruh credential disimpan melalui environment variables dan tidak diunggah ke GitHub.
-
-## 9. Deployment dan Domain
-
-### Platform Deployment
-
-| Komponen | Platform | Alasan |
-|---|---|---|
-| Frontend | [Platform] | Mendukung React dan integrasi GitHub |
-| Backend | [Platform] | Mendukung deployment Django REST API |
-| Database | [Platform] | PostgreSQL terkelola |
-| Object Storage | [Platform] | Penyimpanan media persisten |
-
-### Informasi Domain
-
-- **Registrar:** DewaBiz
-- **Domain:** faiyu.my.id
-- **Subdomain:** paypa-kottabarat.faiyu.my.id
-- **Protokol:** HTTPS
-
-### DNS Record
-
-| Type | Host | Target | TTL |
-|---|---|---|---|
-| [Type] | paypa-kottabarat | [Target DNS] | [TTL] |
-
-## 10. Testing dan CI/CD
-
-Pengujian backend:
+Pengujian backend dijalankan dari direktori `backend`.
 
 ```bash
-cd backend
 uv run python manage.py test
 ```
 
-Pengujian build frontend:
+Build frontend dijalankan dari direktori `frontend`.
 
 ```bash
-cd frontend
 npm run build
 ```
 
-Otomatisasi workflow tersedia pada `.github/workflows/`.
-
-Status workflow: [GitHub Actions](https://github.com/hilllz-nrl-fhmi/web-prm-aum-kelompok-HIFA/actions).
-
-## 11. Akun Demo dan Disclaimer
-
-Akun demo staf untuk penilaian diberikan secara terpisah kepada dosen. Credential tidak dicantumkan pada repository publik.
-
-Website ini dibuat untuk memenuhi Tugas 2 mata kuliah Pemrograman Web berbasis Framework dan bukan website resmi PAYPA Kottabarat.
+Konfigurasi workflow tersedia pada [`.github/workflows/`](.github/workflows/). Riwayat eksekusinya dapat dilihat melalui [GitHub Actions](https://github.com/hilllz-nrl-fhmi/web-prm-aum-kelompok-HIFA/actions).
 
 ---
 
-**Developed by HIFA**
+Website ini dibuat untuk tugas kuliah Pemrograman Web berbasis Framework dan bukan website resmi Panti Asuhan Yatim Putri ‘Aisyiyah Cabang Kottabarat Surakarta.
