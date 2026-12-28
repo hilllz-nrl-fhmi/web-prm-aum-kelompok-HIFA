@@ -138,7 +138,13 @@ def origins(name, default=""):
 
 ALLOWED_HOSTS = origins("ALLOWED_HOSTS", "localhost,127.0.0.1")
 CSRF_TRUSTED_ORIGINS = origins("CSRF_TRUSTED_ORIGINS")
-CORS_ALLOWED_ORIGINS = origins("CORS_ALLOWED_ORIGINS", "http://localhost:3000,http://localhost:3001,http://127.0.0.1:3000,http://127.0.0.1:3001")
+CORS_ALLOWED_ORIGINS = origins(
+    "CORS_ALLOWED_ORIGINS",
+    "http://localhost:3000,http://localhost:3001,"
+    "http://127.0.0.1:3000,http://127.0.0.1:3001,"
+    "https://paypa-kottabarat.faiyu.my.id,"
+    "https://paypa-kottabarat.vercel.app"
+)
 INSTALLED_APPS += [
     "corsheaders",
     "rest_framework",
