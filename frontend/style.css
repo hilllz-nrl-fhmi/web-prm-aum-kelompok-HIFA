@@ -1393,7 +1393,7 @@ main .grid > article:hover {
 .pcContactLink small {
   display: block;
   font-size: 12px;
-  color: var(--muted);x 
+  color: var(--muted);
   margin-bottom: 2px;
 }
 
