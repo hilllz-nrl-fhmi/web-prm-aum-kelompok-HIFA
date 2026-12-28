@@ -38,6 +38,7 @@ class Profil(m.Model):
     misi = m.TextField(blank=True, help_text="Satu misi per baris")
     alamat = teks()
     telepon = teks()
+    whatsapp = teks()
     email = m.EmailField(blank=True)
     jam = teks()
     jumlah_anak = m.PositiveIntegerField(

@@ -1361,3 +1361,42 @@ main .grid > article:hover {
     max-height: 300px;
   }
 }
+
+/* Kontak resmi */
+.pcContactList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pcContactLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #315e85;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.pcContactLink svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  stroke-width: 1.5;
+}
+
+.pcContactLink span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.pcContactLink small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);x 
+  margin-bottom: 2px;
+}
+
+.pcContactLink:hover {
+  color: var(--primary);
+}

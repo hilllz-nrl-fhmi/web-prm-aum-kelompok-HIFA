@@ -418,23 +418,70 @@ function Home({ p }) {
     </>
   );
 }
-function Contact({ p }) {
+
+function WhatsAppIcon() {
   return (
-    <div>
-      {p.telepon && (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.6L4 20l1.1-4.1a8.5 8.5 0 1 1 15.4-4.4Z" />
+      <path d="M9 7.5 7.8 8.7c-.5.5-.2 1.5.2 2.3 1.2 2.4 2.9 4.1 5.3 5.1.8.4 1.7.5 2.2 0l1.2-1.2-2.5-2.1-1.1 1.1a8 8 0 0 1-3.1-3.1l1.1-1.1Z" />
+    </svg>
+  );
+}
+
+function Contact({ p }) {
+  const tel = p.telepon?.replace(/[^+0-9]/g, "");
+  const wa = p.whatsapp?.replace(/\D/g, "").replace(/^0/, "62");
+
+  return (
+    <div className="pcContactList">
+      {tel && (
+        <a className="pcContactLink" href={`tel:${tel}`}>
+          <Icon name="phone" />
+          <span>
+            <small>Telepon kantor</small>
+            {p.telepon}
+          </span>
+        </a>
+      )}
+
+      {wa && (
         <a
-          href={`https://wa.me/${p.telepon.replace(/\D/g, "").replace(/^0/, "62")}`}
+          className="pcContactLink"
+          href={`https://wa.me/${wa}`}
           target="_blank"
           rel="noopener noreferrer"
         >
-          {p.telepon}
+          <WhatsAppIcon />
+          <span>
+            <small>WhatsApp</small>
+            {p.whatsapp}
+          </span>
         </a>
       )}
-      <br />
-      {p.email && <a href={"mailto:" + p.email}>{p.email}</a>}
+
+      {p.email && (
+        <a
+          className="pcContactLink"
+          href={`mailto:${p.email}`}
+        >
+          <Icon name="mail" />
+          <span>{p.email}</span>
+        </a>
+      )}
     </div>
   );
 }
+
 function Profile({ p }) {
   const loc = useLocation();
   useEffect(() => {
@@ -686,7 +733,7 @@ const sections = {
   sorotan: ["Foto sorotan", "nama gambar kredit urutan aktif"],
   profil: [
     "Profil & kontak",
-    "nama singkat jenis induk tagline tentang sejarah visi misi alamat jam telepon email jumlah_anak label1 nilai1 label2 nilai2 label3 nilai3 hero kredit akreditasi_predikat akreditasi_lembaga akreditasi_nomor akreditasi_mulai akreditasi_sampai akreditasi_gambar",
+    "nama singkat jenis induk tagline tentang sejarah visi misi alamat jam telepon whatsapp email jumlah_anak label1 nilai1 label2 nilai2 label3 nilai3 hero kredit akreditasi_predikat akreditasi_lembaga akreditasi_nomor akreditasi_mulai akreditasi_sampai akreditasi_gambar",
   ],
   agenda: ["Agenda", "nama mulai tempat keterangan"],
   rutin: ["Kegiatan rutin", "nama kategori frekuensi urutan aktif"],
@@ -1616,6 +1663,7 @@ function PublicFooter({ p, links }) {
   const social = links.filter((x) => network(x.url));
   const related = links.filter((x) => !network(x.url));
   const tel = p.telepon?.replace(/[^+0-9]/g, "");
+  const wa = p.whatsapp?.replace(/\D/g, "").replace(/^0/, "62");
   const brand = p.singkat || p.nama;
   const maps = mapUrl(p);
   return (
@@ -1640,6 +1688,17 @@ function PublicFooter({ p, links }) {
               <a href={"tel:" + tel}>
                 <Icon name="phone" />
                 {p.telepon}
+              </a>
+            )}
+            {wa && (
+              <a
+                href={`https://wa.me/${wa}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Hubungi melalui WhatsApp"
+              >
+                <WhatsAppIcon />
+                {p.whatsapp}
               </a>
             )}
             {p.email && (
