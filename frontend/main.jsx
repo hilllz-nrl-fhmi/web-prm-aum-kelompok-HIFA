@@ -422,7 +422,13 @@ function Contact({ p }) {
   return (
     <div>
       {p.telepon && (
-        <a href={"tel:" + p.telepon.replace(/[^+0-9]/g, "")}>{p.telepon}</a>
+        <a
+          href={`https://wa.me/${p.telepon.replace(/\D/g, "").replace(/^0/, "62")}`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {p.telepon}
+        </a>
       )}
       <br />
       {p.email && <a href={"mailto:" + p.email}>{p.email}</a>}
