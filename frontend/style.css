@@ -1366,7 +1366,7 @@ main .grid > article:hover {
 .pcContactList {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
 }
 
 .pcContactLink {
@@ -1381,20 +1381,14 @@ main .grid > article:hover {
 .pcContactLink svg {
   width: 19px;
   height: 19px;
-  flex-shrink: 0;
+  flex: 0 0 19px;
+  color: inherit;
   stroke-width: 1.5;
 }
 
 .pcContactLink span {
   min-width: 0;
   overflow-wrap: anywhere;
-}
-
-.pcContactLink small {
-  display: block;
-  font-size: 12px;
-  color: var(--muted);
-  margin-bottom: 2px;
 }
 
 .pcContactLink:hover {

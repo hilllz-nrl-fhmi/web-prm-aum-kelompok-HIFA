@@ -232,3 +232,18 @@ main.home + aside {
   }
   .pfLogin { max-width: 100%; }
 }
+
+/* Konsistensi ikon kontak footer */
+.payFooter .pfAddress > a > svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  color: #9ec9ef;
+  stroke-width: 1.5;
+}
+
+.payFooter .pfAddress > a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}

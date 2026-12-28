@@ -445,12 +445,13 @@ function Contact({ p }) {
   return (
     <div className="pcContactList">
       {tel && (
-        <a className="pcContactLink" href={`tel:${tel}`}>
+        <a
+          className="pcContactLink"
+          href={`tel:${tel}`}
+          aria-label={`Telepon kantor ${p.telepon}`}
+        >
           <Icon name="phone" />
-          <span>
-            <small>Telepon kantor</small>
-            {p.telepon}
-          </span>
+          <span>{p.telepon}</span>
         </a>
       )}
 
@@ -460,12 +461,10 @@ function Contact({ p }) {
           href={`https://wa.me/${wa}`}
           target="_blank"
           rel="noopener noreferrer"
+          aria-label={`WhatsApp ${p.whatsapp}`}
         >
           <WhatsAppIcon />
-          <span>
-            <small>WhatsApp</small>
-            {p.whatsapp}
-          </span>
+          <span>{p.whatsapp}</span>
         </a>
       )}
 
