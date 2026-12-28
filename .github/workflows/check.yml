@@ -1,21 +1,73 @@
 name: Portal AUM
+
 on: [push, pull_request]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portal-aum-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
+  # Pengujian program
   checks:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - uses: astral-sh/setup-uv@v6
+
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - run: uv sync --frozen && uv run python manage.py test
+
+      - name: Test backend
+        run: uv sync --frozen && uv run python manage.py test
         working-directory: backend
-      - run: npm ci && npm run build
+
+      - name: Build frontend
+        run: npm ci && npm run build
         working-directory: frontend
         env:
           VITE_API_URL: http://localhost:8000/api/
-      - run: docker compose config --quiet
+
+      - name: Validate Docker Compose
+        run: docker compose config --quiet
+
+  # Deployment produksi Vercel
+  deploy:
+    needs: checks
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Install Vercel CLI
+        run: npm install -g vercel@69.10.0
+
+      - name: Deploy backend
+        working-directory: backend
+        env:
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID_BACKEND }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN_BACKEND }}
+        run: vercel deploy --prod --yes
+
+      - name: Deploy frontend
+        working-directory: frontend
+        env:
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID_FRONTEND }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN_FRONTEND }}
+        run: vercel deploy --prod --yes
