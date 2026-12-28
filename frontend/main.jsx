@@ -369,7 +369,7 @@ function Home({ p }) {
           <Stat
             icon="users"
             value={p.jumlah_anak}
-            label="Total Anak Asuh"
+            label="Jumlah Anak Asuh PAYPA"
           />
         )}
         {[1, 2, 3].map((i) => (
