@@ -240,6 +240,7 @@ Token bawaan DRF tidak memiliki masa kedaluwarsa otomatis. Apabila API pengelola
 
 Pengujian backend dijalankan dari direktori `backend`.
 
+
 ```bash
 uv run python manage.py test
 ```
@@ -254,4 +255,14 @@ Konfigurasi workflow tersedia pada [`.github/workflows/`](.github/workflows/). R
 
 ---
 
+### Dokumentasi Website
+
+| Komponen | URL atau layanan 
+|---|---|
+| Video Demo | Link Video https://drive.google.com/file/d/12AkO5V1NU2jkPAGTar5NU1bt8yRazlcP/view?usp=drive_link
+| PPT Presentasi | Link PPT https://drive.google.com/file/d/1PbWWqgKDBDorh525uecKaGZD21FGSoCeR/view?usp=sharing
+
+
 Website ini dibuat untuk tugas kuliah Pemrograman Web berbasis Framework dan bukan website resmi Panti Asuhan Yatim Putri ‘Aisyiyah Cabang Kottabarat Surakarta.
+
+
